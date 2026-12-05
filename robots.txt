@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dheerajsai-com.vercel.app/sitemap.xml
+Sitemap: https://dheerajsai.com/sitemap.xml

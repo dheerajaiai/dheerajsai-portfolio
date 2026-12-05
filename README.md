@@ -1,6 +1,6 @@
 # Dheeraj Sai Samineni, portfolio
 
-Source of my portfolio site: https://dheerajsai-com.vercel.app/
+Source of my portfolio site: https://dheerajsai.com/
 
 Plain HTML, CSS and JavaScript. No framework, no build step.
 

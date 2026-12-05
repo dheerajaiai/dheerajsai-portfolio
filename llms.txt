@@ -41,10 +41,10 @@
 
 ## Links
 
-- Website: https://dheerajsai-com.vercel.app/
-- GTM case study: https://dheerajsai-com.vercel.app/gtm.html
-- More about me: https://dheerajsai-com.vercel.app/about.html
-- Résumé: https://dheerajsai-com.vercel.app/resume.pdf
+- Website: https://dheerajsai.com/
+- GTM case study: https://dheerajsai.com/gtm.html
+- More about me: https://dheerajsai.com/about.html
+- Résumé: https://dheerajsai.com/resume.pdf
 - GitHub: https://github.com/dheerajaiai
 - LinkedIn: https://www.linkedin.com/in/dheeraj-sai-samineni
 - Email: dheeraj@dheerajsai.com
