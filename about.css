@@ -52,3 +52,5 @@ h3 { font-size:1.75rem; line-height:2rem; }
 @media (prefers-reduced-motion:reduce) { .btn,.xray svg,.tiles svg,.board tbody tr { transition:none; } .eq i { animation:none!important; } }
 .heroline { display:grid; gap:32px; align-items:end; } .idphoto { max-width:280px; background:var(--bone); color:var(--bg); padding:10px 10px 8px; rotate:3deg; } .idphoto img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:50% 25%; } .idphoto figcaption { padding-top:8px; }
 @media (min-width:768px) { .heroline { grid-template-columns:1fr 260px; } }
+.sprite{position:absolute}
+.foot a.priv{color:inherit;text-decoration:underline;text-underline-offset:3px}

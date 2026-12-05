@@ -50,3 +50,5 @@ dt { font-size: 0.875rem; color: var(--soft); } dd { font-size: 1.25rem; line-he
 @media (min-width: 900px) { .play { grid-template-columns: 1fr 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .co { transition: none; } }
 h1 { color: var(--hot); } .lede { max-width: 620px; font-size: 1.25rem; line-height: 1.75rem; margin-top: 16px; }
+.privline{text-align:center;margin:0;padding:16px 0 32px;font-size:14px}
+.privline a{color:inherit;text-decoration:underline;text-underline-offset:3px}
