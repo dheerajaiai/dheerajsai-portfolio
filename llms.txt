@@ -1,0 +1,50 @@
+# Dheeraj Sai Samineni
+
+> Third year B.Tech IT, Manipal Institute of Technology, Bengaluru, graduating 2028, from Hyderabad. Open to summer 2027 internships in software, data, product or consulting.
+
+## Projects
+
+- ship-or-kill: open source AI agent skill for project pre-mortems, with a Python calculator. https://github.com/dheerajaiai/ship-or-kill
+- Rize Compass: independent data brief in JavaScript from public data on Razorpay Rize. Not a Razorpay product. https://dheerajaiai.github.io/rize-compass/
+
+## Work
+
+- Qsome AI, GTM Strategist, June 2026 to November 2026. Built an end to end qualification workflow using hiring into budget roles, leadership changes and expansion.
+- Octo, team hackathon project, third place: an assistant that sits in a group chat and answers from what was said there.
+- ONYX (fintech) and SCOUT (company intelligence): concept stage.
+
+## Campaign
+
+- CODE-AI conference sponsorship, 2025, run single handed: 250 emails sent, 3 deals, $3K in sponsorship. Sponsors included FlutterFlow and Dell.
+
+## Experience
+
+- Global Outreach Head, International Relations Office, MIT Bengaluru, September 2025 to May 2026
+- Founder's Office intern, InternLoom, March 2025 to May 2025
+- Collaborations and Sponsorship Lead, MITB ACM Student Chapter, November 2024 to April 2025
+- Data Analyst Intern and Digital Marketing Intern, Excelerate, July 2023 to August 2023
+
+## Certificates
+
+- Microsoft: Introduction to Microsoft Azure Cloud Services, Market Strategy & Targeting
+- IBM and Coursera: Project Management Fundamentals, Systems Thinking Basics, Machine Learning with Python (with V2 badge)
+- Vanderbilt University: Generative AI Primer, Agentic AI and AI Agents: A Primer for Leaders, Prompt Engineering for ChatGPT, Advanced Prompt Engineering
+- Google: Foundations: Data, Data, Everywhere, Crash Course on Python
+- Penn Engineering, Board Infinity, BITS Pilani: Java and programming courses
+- Job simulations: Siemens Mobility, Goldman Sachs (Risk, Operations), Electronic Arts, British Airways, Accenture
+- AlgoUniversity: ATF 2024 Stage 2 Candidate
+
+## Interests
+
+- Travel and photos, trip planning and rewards, cooking, food, gym, basketball, singing, music, cars
+- Uses wired earphones and Apple devices
+
+## Links
+
+- Website: https://dheerajsai-com.vercel.app/
+- GTM case study: https://dheerajsai-com.vercel.app/gtm.html
+- More about me: https://dheerajsai-com.vercel.app/about.html
+- Résumé: https://dheerajsai-com.vercel.app/resume.pdf
+- GitHub: https://github.com/dheerajaiai
+- LinkedIn: https://www.linkedin.com/in/dheeraj-sai-samineni
+- Email: dheeraj@dheerajsai.com
