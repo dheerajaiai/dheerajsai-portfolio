@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dheeraj Sai Samineni · Portfolio</title>
-<meta name="description" content="Portfolio of Dheeraj Sai Samineni, third year B.Tech IT student at MIT Bengaluru (Manipal): open source projects, GTM and sponsorship work. Seeking summer 2027 internships.">
+<meta name="description" content="Portfolio of Dheeraj Sai Samineni, third year B.Tech IT student at Manipal Institute of Technology, Bengaluru: open source projects, GTM and sponsorship work. Seeking summer 2027 internships.">
 <meta name="theme-color" content="#0a0d15">
 <meta name="author" content="Dheeraj Sai Samineni">
 <link rel="canonical" href="https://dheerajsai.com/">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Dheeraj Sai Samineni">
 <meta property="og:url" content="https://dheerajsai.com/">
 <meta property="og:title" content="Dheeraj Sai Samineni · Portfolio">
-<meta property="og:description" content="Portfolio of Dheeraj Sai Samineni, third year B.Tech IT student at MIT Bengaluru (Manipal): open source projects, GTM and sponsorship work. Seeking summer 2027 internships.">
+<meta property="og:description" content="Portfolio of Dheeraj Sai Samineni, third year B.Tech IT student at Manipal Institute of Technology, Bengaluru: open source projects, GTM and sponsorship work. Seeking summer 2027 internships.">
 <meta property="og:image" content="https://dheerajsai.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,7 +21,8 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="preload" href="img/stage.webp" as="image">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -41,7 +42,7 @@
    "isPartOf": {
     "@id": "https://dheerajsai.com/#website"
    },
-   "dateModified": "2026-12-05",
+   "dateModified": "2026-12-07",
    "mainEntity": {
     "@id": "https://dheerajsai.com/#person"
    }
@@ -53,7 +54,7 @@
    "url": "https://dheerajsai.com/",
    "image": "https://dheerajsai.com/og.png",
    "email": "mailto:dheeraj@dheerajsai.com",
-   "description": "Work by Dheeraj Sai Samineni, where technology and business meet: GTM, outreach, sponsorships and building. IT student at MIT Bengaluru (Manipal). Open to summer 2027 internships.",
+   "description": "Work by Dheeraj Sai Samineni, where technology and business meet: GTM, outreach, sponsorships and building. IT student at Manipal Institute of Technology, Bengaluru. Open to summer 2027 internships.",
    "sameAs": [
     "https://www.linkedin.com/in/dheeraj-sai-samineni",
     "https://github.com/dheerajaiai"
@@ -80,115 +81,319 @@
  ]
 }
 </script>
-<script src="script.js" defer></script>
+<script src="script.js"></script>
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
+<!-- System: the live site's identity (stage black, cream, blazer navy, stage blue, Bricolage Grotesque).
+     Story: .review/design/screenplay-2026-12-07.md. Builders on one side, sellers on the other, and the zone where a job needs both. -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <symbol id="zz" viewBox="0 0 26 16"><circle cx="9" cy="8" r="6.5" style="fill:var(--zl,none)"/><circle cx="17" cy="8" r="6.5" style="fill:var(--zr,none)"/><path d="M13 2.88A6.5 6.5 0 0 1 13 13.12 6.5 6.5 0 0 1 13 2.88Z" style="fill:var(--zm,none)"/><circle cx="9" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="17" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></symbol>
+  <symbol id="i-term" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3.5"/><path d="M7 10l3 2.5L7 15M12.5 15.5h4.5"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 10v4h3.5L15 19V5L6.5 10H3z"/><path d="M18.5 9a4.5 4.5 0 0 1 0 6M7 14.5l1.5 5h3"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L2.5 10.5l7.5 3 3 7.5L21 3z"/><path d="M10 13.5l5-5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3.5 20.5h17M5.5 16l4.5-4.5 3.5 3.5 6-6.5"/><path d="M15 8.5h4.5V13"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 21l1.5-1 1.5 1v-2l-1.5-1.2V13l8 2.5v-2L12 8.5V4a1 1 0 0 0-2 0v4.5L2 13.5v2l8-2.5v4.8L8.5 19v2z"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></symbol>
+  <symbol id="i-gym" viewBox="0 0 24 24"><path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></symbol>
+  <symbol id="i-ice" viewBox="0 0 24 24"><path d="M7.5 10.5a4.5 4.5 0 1 1 9 0"/><path d="M7 10.5h10L12 21.5z"/><path d="M9.5 13.5l4 2.5"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V5.5l11-2.5v12.5"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="15.5" r="3"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 16.5V13l2.3-5h13.4L21 13v3.5H3z"/><path d="M3 13h18"/><circle cx="7.5" cy="16.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/></symbol>
+  <symbol id="i-way" viewBox="0 0 24 24"><path d="M4 19c0-7 5-12 13-12"/><path d="M14 3.5L17.5 7 14 10.5"/><path d="M4 5v4M4 13v.5" /></symbol>
+</svg>
 <a class="skip" href="#work">Skip to the work</a>
 <header class="top"><nav aria-label="Main">
   <a class="name" href="#top" aria-label="Dheeraj Sai Samineni, back to top"><span class="full">Dheeraj Sai Samineni</span><span class="short" aria-hidden="true">DS</span></a>
-  <div class="links"><a href="#work">Work</a><a href="#all">Everything</a><a href="#school">School</a><a href="about.html" target="_blank" rel="noopener">About me ↗</a></div>
+  <div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#life">Interests</a><a href="#school">School</a></div>
   <button class="mail" type="button" data-copy="dheeraj@dheerajsai.com">Copy email</button>
 </nav></header>
 
 <main id="main">
-<section class="hero" id="top">
+<section class="story" id="top" aria-label="Intro">
   <div class="stage">
-    <div class="shot">
-      <img src="img/stage.webp" width="800" height="1200" fetchpriority="high" alt="Dheeraj speaking into a microphone, holding a phone">
-    </div>
-    <div class="shade" aria-hidden="true"></div>
-    <div class="shot over">
-      <a class="tag" href="#shipkill"><b>ship-or-kill</b><span>my open source AI skill</span><i>Go · Go with cuts · Pause · Kill</i></a>
-    </div>
-    <div class="copy">
-      <h1><span>I build tools.</span> <span>I run outreach.</span></h1>
-      <div class="foot">
-        <p>Third year IT student at MIT Bengaluru (Manipal), looking for a summer 2027 internship in software, data, product or consulting.</p>
-        <div class="row"><a class="btn go" href="#work">See the work</a><a class="txt" href="resume.pdf">Résumé</a><a class="txt" href="https://github.com/dheerajaiai" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div class="sc intro">
+      <div class="shot photo">
+        <img src="img/stage.webp" width="800" height="1200" alt="Dheeraj speaking into a microphone, holding a phone">
+      </div>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="copy">
+        <p class="kick">Dheeraj Sai Samineni · IT student, Manipal Institute of Technology, Bengaluru</p>
+        <h1><span class="ln"><span>Hi, I’m</span></span> <span class="ln"><span>Dheeraj.</span></span></h1>
+        <div class="foot">
+          <p class="bet">If you found your way here, I bet I can impress you.</p>
+          <p class="bet b2">If I don’t, there’s something for you at the <a href="#contact">end of the page</a>.</p>
+        </div>
       </div>
     </div>
-    <dl class="specs">
-      <div><dt>graduating, B.Tech IT</dt><dd>2028</dd></div>
-      <div><dt>sponsorship, CODE-AI 2025</dt><dd>$3K</dd></div>
-      <div><dt>place, team hackathon</dt><dd>3rd</dd></div>
-      <div><dt>projects with live pages and code</dt><dd>2</dd></div>
-    </dl>
+
+    <div class="sc zones">
+      <p class="line lt" data-words>On one side, <em class="kt">tech</em> people take an idea and build it into something real.</p>
+      <div class="venn" aria-hidden="true">
+        <div class="ring a"><div class="roll">
+          <svg class="o" viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" pathLength="100"/></svg>
+          <div class="in"><b>Tech</b><span class="ic"><svg><use href="#i-code"/></svg><svg><use href="#i-term"/></svg><svg><use href="#i-gear"/></svg></span></div>
+        </div></div>
+        <div class="ring b"><div class="roll">
+          <svg class="o" viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" pathLength="100"/></svg>
+          <div class="in"><b>Business</b><span class="ic"><svg><use href="#i-mega"/></svg><svg><use href="#i-send"/></svg><svg><use href="#i-chart"/></svg></span></div>
+        </div></div>
+        <div class="lens"></div>
+        <div class="spark"><i style="--a:0deg"></i><i style="--a:36deg"></i><i style="--a:72deg"></i><i style="--a:108deg"></i><i style="--a:144deg"></i><i style="--a:180deg"></i><i style="--a:216deg"></i><i style="--a:252deg"></i><i style="--a:288deg"></i><i style="--a:324deg"></i><b class="ripple"></b></div>
+        <div class="one"></div>
+      </div>
+      <p class="line lb" data-words>On the other, <em class="kb">business</em> people make sure the company grows and the money keeps coming in.</p>
+      <div class="three">
+        <p class="all">I work in all three.</p>
+        <ul class="legend"><li><i class="t"></i>Tech</li><li><i class="m"></i>Tech + business</li><li><i class="b"></i>Business</li></ul>
+      </div>
+    </div>
+
+    <div class="sc boom" aria-hidden="true"><div class="fill"></div><i class="wave"></i><i class="wave w2"></i><i class="flash"></i></div>
+
+    <div class="sc map" id="map">
+      <div class="mhead">
+        <p class="eyebrow">So far</p>
+        <h2>Here’s what I’ve done.</h2>
+        <p class="sub">Every dot is a project or a role, in order. Tap one to jump to it.</p>
+      </div>
+      <div class="clock" aria-hidden="true"><svg viewBox="0 0 100 100"><circle class="face" cx="50" cy="50" r="47"/><g class="ticks"><path d="M50 7v6M50 87v6M7 50h6M87 50h6M28.5 12.8l2 3.5M69.5 83.7l2 3.5M12.8 28.5l3.5 2M83.7 69.5l3.5 2M12.8 71.5l3.5-2M83.7 30.5l3.5-2M28.5 87.2l2-3.5M69.5 16.3l2-3.5"/></g><path class="hh" d="M50 50V30"/><path class="mh" d="M50 50V13"/><circle cx="50" cy="50" r="2.6" class="pin"/></svg></div>
+      <ol class="tline">
+        <li class="z-m"><a href="#x-excelerate"><i class="dot"></i><span class="yr">Jul 2023</span><b>Excelerate, Dubai</b><span class="what">Data and marketing intern</span></a></li>
+        <li class="z-b"><a href="#x-acm"><i class="dot"></i><span class="yr">Nov 2024</span><b>ACM Student Chapter</b><span class="what">Sponsorship lead</span></a></li>
+        <li class="z-b"><a href="#x-internloom"><i class="dot"></i><span class="yr">Mar 2025</span><b>InternLoom</b><span class="what">Founder’s Office intern</span></a></li>
+        <li class="z-b"><a href="#codeai"><i class="dot"></i><span class="yr">2025</span><b>CODE-AI</b><span class="what">$3K in sponsorship</span></a></li>
+        <li class="z-t"><a href="#electiq"><i class="dot"></i><span class="yr">2025</span><b>ElectIQ</b><span class="what">Google Prompt Wars</span></a></li>
+        <li class="z-b"><a href="#x-outreach"><i class="dot"></i><span class="yr">Sep 2025</span><b>Global Outreach Head</b><span class="what">MIT Bengaluru</span></a></li>
+        <li class="z-t"><a href="#shipkill"><i class="dot"></i><span class="yr">2026</span><b>ship-or-kill</b><span class="what">Open source AI skill</span></a></li>
+        <li class="z-t"><a href="#rize"><i class="dot"></i><span class="yr">2026</span><b>Rize Compass</b><span class="what">Data brief</span></a></li>
+        <li class="z-m"><a href="#octo"><i class="dot"></i><span class="yr">2026</span><b>Octo</b><span class="what">3rd, Hack Sprint</span></a></li>
+        <li class="z-m"><a href="#qsome"><i class="dot"></i><span class="yr">Jun 2026</span><b>Qsome AI</b><span class="what">GTM Intern</span></a></li>
+        <li class="z-m"><a href="#scout"><i class="dot"></i><span class="yr">Now</span><b>SCOUT</b><span class="what">Being built</span></a></li>
+      </ol>
+      <nav class="skipbar" aria-label="Jump to a section"><span>Skip to</span><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#life">Off the clock</a><a href="#school">Certificates</a><a href="#contact">The gift</a></nav>
+    </div>
   </div>
+  <a class="skipintro" href="#work">Skip intro</a>
 </section>
 
-<section class="work" id="work"><div class="wrap">
+<section class="work" id="work" data-f="all"><div class="wrap">
   <p class="eyebrow">Selected work</p>
-  <h2 data-split>Code, outreach and sponsorship.</h2>
-  <article class="case pj sk rv" id="shipkill">
-    <p class="meta">Open source · Python · 2026</p><h3>ship-or-kill</h3>
-    <p>A free AI agent skill that judges a project idea before you build it, with estimates and risks from a bundled calculator. MIT licence, tests included.</p>
-    <ul class="verdicts seq" aria-label="The four verdicts"><li>Go</li><li>Go with cuts</li><li>Pause</li><li>Kill</li></ul>
-    <p>Works with Claude Code, Codex, Cursor and Gemini CLI.</p>
-    <div class="row"><a class="btn wine" href="https://dheerajaiai.github.io/ship-or-kill/" target="_blank" rel="noopener">Project site ↗</a><a class="btn" href="https://github.com/dheerajaiai/ship-or-kill" target="_blank" rel="noopener">Code ↗</a></div>
-  </article>
-  <article class="case pj rc rv" id="rize">
-    <p class="meta">Independent data brief · JavaScript · 2026</p><h3>Rize Compass</h3>
-    <p>Built after the Razorpay Rize x Replit Buildathon, from public data on Razorpay Rize. Not a Razorpay product.</p>
-    <ul class="rules seq" aria-label="How it handles evidence"><li>Under 30 observations, counts only</li><li>95% intervals where sampling is real</li><li>Comparisons it cannot support are held back</li></ul>
-    <div class="row"><a class="btn wine" href="https://dheerajaiai.github.io/rize-compass/" target="_blank" rel="noopener">Live demo ↗</a><a class="btn" href="https://github.com/dheerajaiai/rize-compass" target="_blank" rel="noopener">Code ↗</a></div>
-  </article>
-  <article class="case big rv" id="codeai">
-    <div><p class="meta">MITB ACM Student Chapter · 2025</p><h3>CODE-AI conference sponsorship</h3><p>A conference set at the MAHE Dubai campus, hosted by MAHE Bangalore. I ran the sponsorship campaign on my own. Sponsors included FlutterFlow and Dell.</p></div>
-    <dl class="nums seq"><div><dt>emails sent</dt><dd>250</dd></div><div><dt>deals</dt><dd>3</dd></div><div><dt>in sponsorship</dt><dd>$3K</dd></div></dl>
-  </article>
-  <article class="case qs rv">
-    <p class="meta">Qsome AI · GTM Strategist · Jun 2026 to Nov 2026</p><h3>Deciding who gets an email.</h3>
-    <p>I built an end to end workflow that decides which companies deserve an email before anyone writes one.</p>
-    <figure class="flow seq"><ol><li>Hiring into budget roles</li><li>Leadership changes</li><li>Expansion</li></ol><p>Worth an email?</p><figcaption>A sketch of the rule. No real data.</figcaption></figure>
-    <p>We began with email outreach and ran into new domain problems. In October 2026 I moved to LinkedIn outreach.</p>
-    <a class="btn fig" href="gtm.html">Read the GTM story →</a>
-  </article>
-  <article class="case oc rv" id="octo">
-    <p class="meta">Hackathon · third place, team project</p><h3>Octo answers in your group chat.</h3>
-    <div class="chat seq"><p class="q">What is my schedule next week?</p><p class="a">Octo answers from what was said in the group.</p></div>
-    <p>It remembers announcements and answers by direct message. It reads only the groups it is added to.</p>
-  </article>
-</div></section>
-
-<section class="story" aria-labelledby="story-label"><div class="pin">
-  <p class="eyebrow" id="story-label">A bit about me</p>
-  <div class="lines" data-story>
-    <p>I’m a third year <em class="k1">IT</em> student.</p>
-    <p>I like where <em class="k2">tech</em> meets <em class="k1">business.</em></p>
-    <p>I <em class="k3">build</em> with AI coding tools.</p>
-    <p>I <em class="k2">write</em> cold emails to companies.</p>
-    <p>And I keep looking for the <em class="k3">easier way.</em></p>
+  <h2>The work, by zone.</h2>
+  <div class="filters" role="group" aria-label="Show work by zone">
+    <button type="button" data-f="all" aria-pressed="true">All <span>8</span></button>
+    <button type="button" data-f="t" aria-pressed="false"><svg class="zi t" viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech <span>3</span></button>
+    <button type="button" data-f="b" aria-pressed="false"><svg class="zi b" viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Business <span>1</span></button>
+    <button type="button" data-f="m" aria-pressed="false"><svg class="zi m" viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech + business <span>4</span></button>
   </div>
+  <p class="sr" aria-live="polite" data-count></p>
+
+  <div class="cards">
+    <article class="card feat" id="shipkill" data-zone="t">
+      <div class="cap">
+        <p class="tags"><span class="zone t"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech</span><span class="type">Open source · Python · 2026</span></p>
+        <h3><a class="stretch" href="https://dheerajaiai.github.io/ship-or-kill/" target="_blank" rel="noopener">ship-or-kill</a></h3>
+        <dl class="wmr">
+          <div><dt>What it is</dt><dd>A free AI agent skill that judges a project idea before you build it, with estimates and risks from a bundled calculator.</dd></div>
+          <div><dt>My part</dt><dd>My own open source project.</dd></div>
+          <div><dt>Where it is</dt><dd>Live, with a project site and public code. Works with Claude Code, Codex, Cursor and Gemini CLI.</dd></div>
+        </dl>
+        <ul class="verdicts" data-play="verdicts" aria-label="The four verdicts"><li class="lit">Go</li><li>Go with cuts</li><li>Pause</li><li>Kill</li></ul>
+        <div class="row acts"><a class="btn go" href="https://dheerajaiai.github.io/ship-or-kill/" target="_blank" rel="noopener">Project site ↗</a><a class="btn" href="https://github.com/dheerajaiai/ship-or-kill" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+      <div class="frame pic"><img src="img/work/shipkill-1200.webp" srcset="img/work/shipkill-800.webp 800w, img/work/shipkill-1200.webp 1200w" sizes="(min-width:1000px) 640px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="The ship-or-kill project page"></div>
+    </article>
+
+    <article class="card" id="rize" data-zone="t">
+      <div class="cap">
+        <p class="tags"><span class="zone t"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech</span><span class="type">Data brief · JavaScript · 2026</span></p>
+        <h3><a class="stretch" href="https://dheerajaiai.github.io/rize-compass/" target="_blank" rel="noopener">Rize Compass</a></h3>
+        <dl class="wmr">
+          <div><dt>What it is</dt><dd>An independent data brief from public data on Razorpay Rize. Not a Razorpay product.</dd></div>
+          <div><dt>My part</dt><dd>Built it after the Razorpay Rize x Replit Buildathon.</dd></div>
+          <div><dt>Where it is</dt><dd>Live demo and public code.</dd></div>
+        </dl>
+        <ul class="rules" aria-label="How it handles evidence"><li>Under 30 observations, counts only</li><li>95% intervals where sampling is real</li><li>Comparisons it cannot support are held back</li></ul>
+        <div class="row acts"><a class="btn go" href="https://dheerajaiai.github.io/rize-compass/" target="_blank" rel="noopener">Live demo ↗</a><a class="btn" href="https://github.com/dheerajaiai/rize-compass" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+      <div class="frame pic"><img src="img/work/rize-1200.webp" srcset="img/work/rize-800.webp 800w, img/work/rize-1200.webp 1200w" sizes="(min-width:1000px) 540px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="The Rize Compass brief page"></div>
+    </article>
+
+    <article class="card" id="octo" data-zone="m">
+      <div class="cap">
+        <p class="tags"><span class="zone m"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech + business</span><span class="type">Hackathon · team project · 2026</span></p>
+        <h3>Octo</h3>
+        <dl class="wmr">
+          <div><dt>What it is</dt><dd>An assistant that sits in a group chat, remembers announcements and answers by direct message. It reads only the groups it is added to.</dd></div>
+          <div><dt>My part</dt><dd>I came up with the product, designed the app and pitched it. A friend built it.</dd></div>
+          <div><dt>Result</dt><dd>Third place at Hack Sprint 2026.</dd></div>
+        </dl>
+      </div>
+      <div class="frame chat" data-play="chat" aria-hidden="true">
+        <i class="old"></i><i class="old"></i>
+        <p class="q">What is my schedule next week?</p>
+        <div class="slot"><p class="typing"><i></i><i></i><i></i></p><p class="a">Octo answers from what was said in the group.</p></div>
+      </div>
+    </article>
+
+    <article class="card" id="codeai" data-zone="b">
+      <div class="cap">
+        <p class="tags"><span class="zone b"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Business</span><span class="type">Sponsorship · ACM Student Chapter · 2025</span></p>
+        <h3>CODE-AI conference sponsorship</h3>
+        <dl class="wmr">
+          <div><dt>What it is</dt><dd>Sponsorship for CODE-AI, a conference set at the MAHE Dubai campus, hosted by MAHE Bangalore.</dd></div>
+          <div><dt>My part</dt><dd>I ran the sponsorship campaign on my own.</dd></div>
+          <div><dt>Result</dt><dd>Sponsors included FlutterFlow and Dell.</dd></div>
+        </dl>
+      </div>
+      <div class="frame field" data-play="dots">
+        <div class="dots" aria-hidden="true"><i class="hit" style="--c:12;--r:1"></i><i class="hit" style="--c:16;--r:5"></i><i class="hit" style="--c:12;--r:8"></i></div>
+        <dl class="nums"><div><dt>emails sent</dt><dd>250</dd></div><div><dt>deals</dt><dd>3</dd></div><div><dt>in sponsorship</dt><dd>$3K</dd></div></dl>
+      </div>
+    </article>
+
+    <article class="card" id="qsome" data-zone="m">
+      <div class="cap">
+        <p class="tags"><span class="zone m"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech + business</span><span class="type">GTM workflow · Qsome AI · 2026</span></p>
+        <h3><a class="stretch" href="gtm.html">Deciding who gets an email.</a></h3>
+        <dl class="wmr">
+          <div><dt>What it is</dt><dd>An end to end workflow that decides which companies deserve an email before anyone writes one.</dd></div>
+          <div><dt>My part</dt><dd>I built it as GTM Intern, Jun 2026 to Nov 2026.</dd></div>
+          <div><dt>What happened</dt><dd>We began with email outreach and ran into new domain problems. In October 2026 I moved to LinkedIn outreach.</dd></div>
+        </dl>
+        <p class="note">The diagram is a sketch of the rule. No real data.</p>
+        <div class="row acts"><a class="btn" href="gtm.html">Read the GTM story →</a></div>
+      </div>
+      <div class="frame flow" data-play="flow" aria-hidden="true">
+        <ol><li>Hiring into budget roles</li><li>Leadership changes</li><li>Expansion</li></ol>
+        <svg viewBox="0 0 300 64" preserveAspectRatio="none"><path d="M50 0 C50 34 150 30 150 64"/><path d="M150 0 L150 64"/><path d="M250 0 C250 34 150 30 150 64"/><path class="p" d="M50 0 C50 34 150 30 150 64"/><path class="p" d="M150 0 L150 64"/><path class="p" d="M250 0 C250 34 150 30 150 64"/></svg>
+        <p class="node">Worth an email?</p>
+      </div>
+    </article>
+  </div>
+
+  <ul class="also">
+    <li id="electiq" data-zone="t"><p class="tags"><span class="zone t"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech</span><span class="type">App · Google Prompt Wars 2025</span></p><h3>ElectIQ</h3><p>An app that explains the election process, built for Google Prompt Wars 2025.</p><p class="st">Live</p></li>
+    <li data-zone="m"><p class="tags"><span class="zone m"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech + business</span><span class="type">Fintech concept</span></p><h3>ONYX</h3><p>A secured credit card that lets students in India build a credit history from 18.</p><p class="st">Pitched at startup competitions</p></li>
+    <li id="scout" data-zone="m"><p class="tags"><span class="zone m"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech + business</span><span class="type">Company intelligence</span></p><h3>SCOUT</h3><p>Company intelligence.</p><p class="st">Being built now</p></li>
+  </ul>
 </div></section>
 
-<section class="all" id="all"><div class="wrap">
-  <p class="eyebrow">Everything</p>
-  <h2 data-split>All my work.</h2>
-  <div class="filters" role="group" aria-label="Filter the work"><button type="button" aria-pressed="true" data-f="">All</button><button type="button" aria-pressed="false" data-f="gtm">GTM</button><button type="button" aria-pressed="false" data-f="partner">Partnerships</button><button type="button" aria-pressed="false" data-f="product">Product and tech</button><button type="button" aria-pressed="false" data-f="concept">Concepts</button></div>
-  <ul class="list seq"><li data-tags="product"><details><summary><span class="when">2026</span><span class="what"><b>ship-or-kill</b><span>Open source project</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>An AI agent skill for project pre-mortems. <a href="#shipkill">See it in selected work →</a></p></div></details></li><li data-tags="product"><details><summary><span class="when">2026</span><span class="what"><b>Rize Compass</b><span>Independent data brief</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>A data brief built from public data on Razorpay Rize. <a href="#rize">See it in selected work →</a></p></div></details></li><li data-tags="gtm"><details><summary><span class="when">Jun 2026 to Nov 2026</span><span class="what"><b>GTM Strategist</b><span>Qsome AI</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>Joined as a GTM intern to find leads and set up meetings. Built an end to end qualification workflow that decides which companies deserve an email.</p><p><a href="gtm.html">Read the GTM story →</a></p></div></details></li><li data-tags="partner"><details><summary><span class="when">Sep 2025 to May 2026</span><span class="what"><b>Global Outreach Head</b><span>International Relations Office, MIT Bengaluru</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>Led a team of 4 on outreach for international university collaborations, semester and faculty exchange, and industry links.</p></div></details></li><li data-tags="partner gtm"><details><summary><span class="when">2025</span><span class="what"><b>CODE-AI conference sponsorship</b><span>MITB ACM Student Chapter</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>Ran the sponsorship campaign on my own. <a href="#codeai">See it in selected work →</a></p></div></details></li><li data-tags="gtm product"><details><summary><span class="when">Mar 2025 to May 2025</span><span class="what"><b>Founder’s Office intern</b><span>InternLoom</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>Made pitch decks for investors, clients and universities. Did market research and idea validation.</p></div></details></li><li data-tags="partner"><details><summary><span class="when">Nov 2024 to Apr 2025</span><span class="what"><b>Collaborations and Sponsorship Lead</b><span>MITB ACM Student Chapter</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>Sponsorship outreach for the chapter, including CODE-AI.</p></div></details></li><li data-tags="gtm product"><details><summary><span class="when">Jul 2023 to Aug 2023</span><span class="what"><b>Data Analyst Intern and Digital Marketing Intern</b><span>Excelerate</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>Where the internships started. Worked with Excel and Tableau.</p></div></details></li><li data-tags="product"><details><summary><span class="when">Hackathon</span><span class="what"><b>Octo</b><span>Third place, team project</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>An assistant that sits in a group chat, remembers announcements and answers by direct message. <a href="#octo">See it in selected work →</a></p></div></details></li><li data-tags="concept"><details><summary><span class="when">Concept stage</span><span class="what"><b>ONYX</b><span>Fintech concept</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>Worked on as design and problem thinking.</p></div></details></li><li data-tags="concept"><details><summary><span class="when">Concept stage</span><span class="what"><b>SCOUT</b><span>Company intelligence concept</span></span><span class="plus" aria-hidden="true"></span></summary><div class="more"><p>A concept, not a product yet.</p></div></details></li></ul>
+<section class="exp" id="experience"><div class="wrap">
+  <p class="eyebrow">Experience</p>
+  <h2>Where I’ve worked.</h2>
+  <ol class="tl">
+    <li id="x-qsome"><p class="when">Jun 2026 to Nov 2026</p><div><p class="tags"><span class="zone m"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech + business</span></p><h3>GTM Intern</h3><p class="org">Qsome AI</p><p>Joined to find leads and set up meetings. Built an end to end qualification workflow that decides which companies deserve an email.</p><a class="txt" href="gtm.html">Read the GTM story →</a></div></li>
+    <li id="x-outreach"><p class="when">Sep 2025 to May 2026</p><div><p class="tags"><span class="zone b"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Business</span></p><h3>Global Outreach Head</h3><p class="org">International Relations Office, Manipal Institute of Technology, Bengaluru</p><p>Led a team of 4 on outreach for international university collaborations, semester and faculty exchange, and industry links.</p></div></li>
+    <li id="x-internloom"><p class="when">Mar 2025 to May 2025</p><div><p class="tags"><span class="zone b"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Business</span></p><h3>Founder’s Office intern</h3><p class="org">InternLoom</p><p>Made pitch decks for investors, clients and universities. Did market research and idea validation.</p></div></li>
+    <li id="x-acm"><p class="when">Nov 2024 to Apr 2025</p><div><p class="tags"><span class="zone b"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Business</span></p><h3>Collaborations and Sponsorship Lead</h3><p class="org">ACM Student Chapter, Manipal Institute of Technology, Bengaluru</p><p>Sponsorship outreach for the chapter, including CODE-AI.</p></div></li>
+    <li id="x-excelerate"><p class="when">Jul 2023 to Aug 2023</p><div><p class="tags"><span class="zone m"><svg viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>Tech + business</span></p><h3>Data Analyst Intern and Digital Marketing Intern</h3><p class="org">Excelerate, Dubai</p><p>Where the internships started. Worked with Excel and Tableau.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="life" id="life"><div class="wrap">
+  <p class="eyebrow">Interests</p>
+  <h2>Off the clock.</h2>
+  <ul class="tiles" data-draw>
+    <li class="wide"><svg class="ico"><use href="#i-plane"/></svg><h3>Travel</h3><p>Maldives and Singapore with family. A solo hostel trip to Udupi in February 2026, and the Western Himalayas in Uttarakhand in May 2026. Goa three times. Kerala is planned.</p></li>
+    <li><svg class="ico"><use href="#i-card"/></svg><h3>Trip planning</h3><p>I plan every family trip within a yearly budget, flights and hotels included, and look after the family’s loyalty memberships.</p></li>
+    <li><svg class="ico"><use href="#i-gym"/></svg><h3>Gym</h3><p>4 to 5 times a week when I’m at college. Basketball sometimes.</p></li>
+    <li><svg class="ico"><use href="#i-ice"/></svg><h3>Food</h3><p>I cook, I look for local food, and I love ice cream.</p></li>
+    <li><svg class="ico"><use href="#i-note"/></svg><h3>Music</h3><p>Pritam, The Weeknd and R&amp;B, on wired earphones. And I sing.</p></li>
+    <li><svg class="ico"><use href="#i-car"/></svg><h3>Cars</h3><p>The dream car is a Range Rover.</p></li>
+    <li class="rule"><svg class="ico"><use href="#i-way"/></svg><p class="q">There is always an easier way.</p><p>Not seeing it does not mean it is not there.</p><a class="txt" href="about.html">More about me →</a></li>
+  </ul>
 </div></section>
 
 <section class="school" id="school"><div class="wrap">
   <p class="eyebrow">School and toolkit</p>
-  <h2 data-split>School and certificates.</h2>
-  <div class="grid">
-    <article class="tile deg rv"><p class="meta">Jul 2024 to May 2028</p><h3>B.Tech Information Technology</h3><p>Manipal Institute of Technology, Bengaluru. Third year now.</p></article>
-    <article class="tile rv"><h3>Tools and skills</h3><ul class="chips"><li>Python</li><li>JavaScript</li><li>Java</li><li>Claude Code</li><li>Codex</li><li>Microsoft Azure</li><li>Excel</li><li>Tableau</li><li>Systems Thinking</li><li>Sales</li></ul><p class="meta">Python and JavaScript are in my public projects. Java is from coursework.</p><p class="meta">I speak Telugu, English and Hindi.</p></article>
-    <article class="tile now rv"><h3>Currently learning</h3><ul class="chips learn"><li>Machine learning</li><li>Deep learning basics</li><li>Agentic AI</li><li>Product management</li><li>Product design</li><li>GTM and lead generation</li><li>Content creation with AI</li></ul></article>
-    <article class="tile wide"><h3>Certificates</h3><ul class="certs top6 seq"><li><b>Machine Learning with Python, with the V2 badge</b><span>IBM and Coursera · Sep 2025</span></li><li><b>Introduction to Java and Object-Oriented Programming</b><span>Penn Engineering · Jun 2025</span></li><li><b>Introduction to Microsoft Azure Cloud Services</b><span>Microsoft · Oct 2026</span></li><li><b>Foundations: Data, Data, Everywhere</b><span>Google · Apr 2025</span></li><li><b>Electronic Arts Product Management Job Simulation</b><span>Electronic Arts · Jun 2025</span></li><li><b>Market Strategy &amp; Targeting</b><span>Microsoft · Aug 2026</span></li></ul><details class="allcerts"><summary class="btn"><span class="c-all">Show all certificates</span><span class="c-few">Show fewer</span></summary><div class="cgrid"><div><h4>Business and product</h4><ul class="certs"><li><b>Systems Thinking Basics</b><span>Coursera · Aug 2026</span></li><li><b>Project Management Fundamentals</b><span>IBM · Aug 2026</span></li><li><b>Siemens Mobility Project Manager Job Simulation</b><span>Siemens · Aug 2025</span></li><li><b>Goldman Sachs Risk Job Simulation</b><span>Goldman Sachs · Jun 2025</span></li><li><b>Goldman Sachs Operations Job Simulation</b><span>Goldman Sachs · Jun 2025</span></li></ul></div><div><h4>AI and data</h4><ul class="certs"><li><b>Generative AI Primer</b><span>Vanderbilt University · Jun 2025</span></li><li><b>Agentic AI and AI Agents: A Primer for Leaders</b><span>Vanderbilt University · Jun 2025</span></li><li><b>Prompt Engineering for ChatGPT</b><span>Vanderbilt University · Jun 2025</span></li><li><b>Advanced Prompt Engineering</b><span>Vanderbilt University · Jun 2025</span></li><li><b>British Airways Data Science Job Simulation</b><span>British Airways · Jan 2025</span></li><li><b>Accenture Data Analytics and Visualization Job Simulation</b><span>Accenture · Nov 2024</span></li></ul></div><div><h4>Programming and cloud</h4><ul class="certs"><li><b>Fundamentals of Java Programming</b><span>Board Infinity · Apr 2025</span></li><li><b>Crash Course on Python</b><span>Google · Apr 2025</span></li><li><b>Introduction to Programming</b><span>BITS Pilani · Apr 2025</span></li><li><b>ATF 2024: Stage 2 Candidate</b><span>AlgoUniversity · 2024</span></li></ul></div></div></details></article>
+  <h2>School and certificates.</h2>
+  <div class="kit">
+    <article class="deg">
+      <p class="meta">Jul 2024 to May 2028</p>
+      <h3>B.Tech Information Technology</h3>
+      <p>Manipal Institute of Technology, Bengaluru. Third year now.</p>
+      <p class="lang">I speak Telugu, English and Hindi.</p>
+    </article>
+    <article class="panel skills">
+      <h3>Tools and skills</h3>
+      <dl class="sk">
+        <div><dt>Programming</dt><dd><ul class="chips"><li>Python</li><li>JavaScript</li><li>Java</li></ul></dd></div>
+        <div><dt>AI coding</dt><dd><ul class="chips"><li>Claude Code</li><li>Codex</li></ul></dd></div>
+        <div><dt>Data</dt><dd><ul class="chips"><li>Excel</li><li>Tableau</li></ul></dd></div>
+        <div><dt>Cloud</dt><dd><ul class="chips"><li>Microsoft Azure</li></ul></dd></div>
+        <div><dt>Business</dt><dd><ul class="chips"><li>Systems Thinking</li><li>Sales</li></ul></dd></div>
+      </dl>
+      <p class="note">Python and JavaScript are in my public projects. Java is from coursework.</p>
+    </article>
+    <article class="panel now">
+      <h3>Currently learning</h3>
+      <ul class="chips"><li>Machine learning</li><li>Deep learning basics</li><li>Agentic AI</li><li>Product management</li><li>Product design</li><li>GTM and lead generation</li><li>Content creation with AI</li></ul>
+    </article>
+  </div>
+
+  <div class="certs">
+    <h3>Certificates</h3>
+    <div class="cg">
+      <section aria-labelledby="c-ai"><h4 id="c-ai">AI and data <span>6</span></h4><ul>
+        <li><b>Machine Learning with Python, with the V2 badge</b><span>IBM and Coursera · Sep 2025</span></li>
+        <li><b>Foundations: Data, Data, Everywhere</b><span>Google · Apr 2025</span></li>
+        <li><b>Generative AI Primer</b><span>Vanderbilt University · Jun 2025</span></li>
+        <li><b>Agentic AI and AI Agents: A Primer for Leaders</b><span>Vanderbilt University · Jun 2025</span></li>
+        <li><b>Prompt Engineering for ChatGPT</b><span>Vanderbilt University · Jun 2025</span></li>
+        <li><b>Advanced Prompt Engineering</b><span>Vanderbilt University · Jun 2025</span></li>
+      </ul></section>
+      <section aria-labelledby="c-code"><h4 id="c-code">Programming and cloud <span>6</span></h4><ul>
+        <li><b>Introduction to Microsoft Azure Cloud Services</b><span>Microsoft · Oct 2026</span></li>
+        <li><b>Introduction to Java and Object-Oriented Programming</b><span>Penn Engineering · Jun 2025</span></li>
+        <li><b>Fundamentals of Java Programming</b><span>Board Infinity · Apr 2025</span></li>
+        <li><b>Crash Course on Python</b><span>Google · Apr 2025</span></li>
+        <li><b>Introduction to Programming</b><span>BITS Pilani · Apr 2025</span></li>
+        <li><b>ATF 2024: Stage 2 Candidate</b><span>AlgoUniversity · 2024</span></li>
+      </ul></section>
+      <section aria-labelledby="c-biz"><h4 id="c-biz">Business and product <span>3</span></h4><ul>
+        <li><b>Market Strategy &amp; Targeting</b><span>Microsoft · Aug 2026</span></li>
+        <li><b>Systems Thinking Basics</b><span>Coursera · Aug 2026</span></li>
+        <li><b>Project Management Fundamentals</b><span>IBM · Aug 2026</span></li>
+      </ul></section>
+      <section aria-labelledby="c-sim"><h4 id="c-sim">Job simulations <span>6</span></h4><ul>
+        <li><b>Electronic Arts Product Management Job Simulation</b><span>Electronic Arts · Jun 2025</span></li>
+        <li><b>Siemens Mobility Project Manager Job Simulation</b><span>Siemens · Aug 2025</span></li>
+        <li><b>Goldman Sachs Risk Job Simulation</b><span>Goldman Sachs · Jun 2025</span></li>
+        <li><b>Goldman Sachs Operations Job Simulation</b><span>Goldman Sachs · Jun 2025</span></li>
+        <li><b>British Airways Data Science Job Simulation</b><span>British Airways · Jan 2025</span></li>
+        <li><b>Accenture Data Analytics and Visualization Job Simulation</b><span>Accenture · Nov 2024</span></li>
+      </ul></section>
+    </div>
   </div>
 </div></section>
 
 <section class="hi" id="contact"><div class="wrap">
-  <h2>Say hi.</h2>
-  <p class="lead">Summer 2027 internships in software, data, product or consulting. Hyderabad first, also Bengaluru, Chennai, Mumbai, Pune and Gurgaon.</p>
-  <div class="row"><a class="btn fig" href="mailto:dheeraj@dheerajsai.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/dheeraj-sai-samineni" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="https://github.com/dheerajaiai" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="resume.pdf">Résumé</a><button class="btn" type="button" data-copy="dheeraj@dheerajsai.com">Copy address</button></div>
-  <a class="polaroid rv" href="about.html" target="_blank" rel="noopener"><img src="img/stage.webp" width="800" height="1200" loading="lazy" alt="Dheeraj speaking into a microphone, holding a phone"><span class="hand">off the clock ↗</span><b>More about me</b></a>
+  <svg class="sign" viewBox="0 0 26 16" aria-hidden="true"><use href="#zz"/></svg>
+  <p class="eyebrow">The end of the page</p>
+  <h2>Still not impressed?</h2>
+  <p class="lead">I promised you something.</p>
+  <div class="box" data-gift>
+    <div class="g0"><button class="btn go gbtn" type="button">Click here for your gift</button><span class="pop" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+    <div class="g1" aria-live="polite">
+      <p class="cute">Seems like you’re a tough one to impress. I love tough challenges.</p>
+      <p class="sub2">Connect with me here.</p>
+      <p class="addr"><a href="mailto:dheeraj@dheerajsai.com">dheeraj@dheerajsai.com</a></p>
+      <div class="row"><a class="btn go" href="mailto:dheeraj@dheerajsai.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/dheeraj-sai-samineni" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="https://github.com/dheerajaiai" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="resume.pdf">Résumé</a><button class="btn" type="button" data-copy="dheeraj@dheerajsai.com">Copy address</button></div>
+    </div>
+  </div>
+  <div class="g2">
+    <p class="eyebrow">As promised</p>
+    <h3>ship-or-kill, a free Claude skill</h3>
+    <p>It tells you whether a project is worth building, before you spend weeks on it. Go, Go with cuts, Pause or Kill, with estimates and risks.</p>
+    <div class="row"><a class="btn go" href="https://github.com/dheerajaiai/ship-or-kill" target="_blank" rel="noopener">Get it on GitHub ↗</a><a class="btn" href="https://dheerajaiai.github.io/ship-or-kill/" target="_blank" rel="noopener">Project site ↗</a></div>
+  </div>
+  <p class="lead last">I’m looking for summer 2027 internships in software, data, product or consulting. Hyderabad first, then Bengaluru, Pune, Mumbai or Gurgaon.</p>
+  <a class="polaroid" href="about.html"><span class="ph"><img src="img/stage.webp" width="800" height="1200" loading="lazy" decoding="async" alt="Dheeraj speaking into a microphone, holding a phone"></span><span class="hand">off the clock</span><b>More about me →</b></a>
 </div></section>
 </main>
-<footer class="end"><p>© 2026 Dheeraj Sai Samineni · Updated <time datetime="2026-12-05">December 2026</time> · <a href="privacy.html">Privacy</a></p></footer>
-<div class="dock"><a class="btn wine" href="mailto:dheeraj@dheerajsai.com">Email</a><a class="btn" href="resume.pdf">Résumé</a></div>
+<footer class="end"><p>© 2026 Dheeraj Sai Samineni · Updated <time datetime="2026-12-07">December 2026</time> · <a href="privacy.html">Privacy</a></p></footer>
+<div class="dock"><a class="btn go" href="mailto:dheeraj@dheerajsai.com">Email</a><a class="btn" href="resume.pdf">Résumé</a></div>
 <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

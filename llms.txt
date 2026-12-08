@@ -1,17 +1,19 @@
 # Dheeraj Sai Samineni
 
-> Third year B.Tech IT, Manipal Institute of Technology, Bengaluru, graduating 2028, from Hyderabad. Open to summer 2027 internships in software, data, product or consulting.
+> Third year B.Tech IT, Manipal Institute of Technology, Bengaluru, graduating 2028, from Hyderabad. Open to summer 2027 internships in software, data, product or consulting. Hyderabad first, then Bengaluru, Pune, Mumbai or Gurgaon.
 
 ## Projects
 
 - ship-or-kill: open source AI agent skill for project pre-mortems, with a Python calculator. https://github.com/dheerajaiai/ship-or-kill
 - Rize Compass: independent data brief in JavaScript from public data on Razorpay Rize. Not a Razorpay product. https://dheerajaiai.github.io/rize-compass/
+- ElectIQ: election process education app built for Google Prompt Wars 2025.
 
 ## Work
 
-- Qsome AI, GTM Strategist, June 2026 to November 2026. Built an end to end qualification workflow using hiring into budget roles, leadership changes and expansion.
-- Octo, team hackathon project, third place: an assistant that sits in a group chat and answers from what was said there.
-- ONYX (fintech) and SCOUT (company intelligence): concept stage.
+- Qsome AI, GTM Intern, June 2026 to November 2026. Built an end to end qualification workflow using hiring into budget roles, leadership changes and expansion.
+- Octo: third place (second runners up) at Hack Sprint 2026 by CDN (Commudle Developer Network). An assistant that sits in a group chat, remembers announcements and answers by direct message. Dheeraj came up with the product, designed the app and pitched it; a friend built it.
+- ONYX: a secured credit card that lets students in India build a credit history from 18. Concept stage, pitched at startup competitions.
+- SCOUT: company intelligence, in progress.
 
 ## Campaign
 
@@ -19,10 +21,10 @@
 
 ## Experience
 
-- Global Outreach Head, International Relations Office, MIT Bengaluru, September 2025 to May 2026
+- Global Outreach Head, International Relations Office, Manipal Institute of Technology, Bengaluru, September 2025 to May 2026
 - Founder's Office intern, InternLoom, March 2025 to May 2025
-- Collaborations and Sponsorship Lead, MITB ACM Student Chapter, November 2024 to April 2025
-- Data Analyst Intern and Digital Marketing Intern, Excelerate, July 2023 to August 2023
+- Collaborations and Sponsorship Lead, ACM Student Chapter, Manipal Institute of Technology, Bengaluru, November 2024 to April 2025
+- Data Analyst Intern and Digital Marketing Intern, Excelerate, Dubai, July 2023 to August 2023
 
 ## Certificates
 
