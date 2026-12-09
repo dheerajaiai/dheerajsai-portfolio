@@ -45,7 +45,6 @@
 
 - Website: https://dheerajsai.com/
 - GTM case study: https://dheerajsai.com/gtm.html
-- More about me: https://dheerajsai.com/about.html
 - Résumé: https://dheerajsai.com/resume.pdf
 - GitHub: https://github.com/dheerajaiai
 - LinkedIn: https://www.linkedin.com/in/dheeraj-sai-samineni
