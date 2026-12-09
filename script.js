@@ -56,15 +56,52 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   if (reduce) { addEventListener('scroll', nav, { passive: true }); nav(); return; }
 
-  // Entrance: the interest icons draw themselves, once, and only if still below the fold.
+  // Reveal: blocks below the fold rise in as they arrive. Blocks that arrive together ripple, with gaps that shrink.
   if ('IntersectionObserver' in window) {
-    var enter = new IntersectionObserver(function (l) {
-      l.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); enter.unobserve(e.target); } });
-    }, { threshold: 0.2 });
-    $$('[data-draw]').forEach(function (g) {
-      [].slice.call(g.children).forEach(function (c, i) { c.style.setProperty('--i', i); });
-      if (g.getBoundingClientRect().top > innerHeight) { g.classList.add('armed'); enter.observe(g); }
+    var rv = new IntersectionObserver(function (l) {
+      l.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; })
+        .sort(function (a, b) { var x = a.getBoundingClientRect(), y = b.getBoundingClientRect(); return (x.top - y.top) || (x.left - y.left); })
+        .forEach(function (el, i) {
+          var d = Math.round(420 * (1 - Math.pow(0.8, i)));
+          el.style.setProperty('--d', d + 'ms'); el.classList.add('shown'); rv.unobserve(el);
+          if (el._count) el._count();
+          if (el.hasAttribute('data-draw')) return;
+          setTimeout(function () { el.classList.toggle('rv', false); el.classList.toggle('shown', false); el.style.removeProperty('--d'); }, d + 1100);
+        });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    $$('[data-draw]').forEach(function (g) { [].slice.call(g.children).forEach(function (c, i) { c.style.setProperty('--i', i); }); });
+    $$('.work .eyebrow,.work h2,.filters,.cards>*,.gt,.also>li,.exp .eyebrow,.exp h2,.tl>li,.life .eyebrow,.life h2,[data-draw],.tiles>li,.school .eyebrow,.school h2,.kit>*,.certs>h3,.cg>*,.hi .eyebrow,.hi .lead,.box,.polaroid').forEach(function (el) {
+      if (el.getBoundingClientRect().top < innerHeight * 0.95) return;
+      el.classList.add(el.hasAttribute('data-draw') ? 'armed' : 'rv');
+      rv.observe(el);
     });
+    // The numbers count up to their real value, held at their final width so nothing moves
+    $$('.nums dd').forEach(function (dd) {
+      var m = dd.textContent.match(/^(\D*)(\d+)(\D*)$/), card = dd.closest('.rv');
+      if (!m || !card) return;
+      var n = +m[2]; dd.style.width = dd.offsetWidth + 'px'; dd.textContent = m[1] + '0' + m[3];
+      var prev = card._count;
+      card._count = function () {
+        if (prev) prev();
+        var t0 = performance.now() + 350;
+        (function step(t) { var k = Math.max(0, Math.min(1, (t - t0) / 1300)); dd.textContent = m[1] + Math.round(n * (1 - Math.pow(1 - k, 3))) + m[3]; if (k < 1) requestAnimationFrame(step); })(t0);
+      };
+    });
+  }
+
+  // Cards follow the pointer with a soft light
+  if (fine) document.addEventListener('pointermove', function (e) {
+    var c = e.target.closest && e.target.closest('.card,.also li,.tiles li,.panel,.deg,.g2');
+    if (!c) return;
+    var r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - r.left).toFixed(0) + 'px'); c.style.setProperty('--my', (e.clientY - r.top).toFixed(0) + 'px');
+  }, { passive: true });
+
+  // The gift button leans toward the pointer
+  var g0 = $('.g0'), gb = $('.gbtn');
+  if (fine && g0 && gb) {
+    g0.addEventListener('pointermove', function (e) { var r = gb.getBoundingClientRect(); gb.style.translate = ((e.clientX - r.left - r.width / 2) * 0.18).toFixed(1) + 'px ' + ((e.clientY - r.top - r.height / 2) * 0.25).toFixed(1) + 'px'; });
+    g0.addEventListener('pointerleave', function () { gb.style.translate = ''; });
   }
 
   // Card loops. Each shows how the project works, runs under 3 s, plays once when it is half in view and again on hover.
@@ -155,6 +192,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function lin(p, a, b) { return Math.max(0, Math.min(1, (p - a) / (b - a))); }
   function seg(p, a, b) { var t = lin(p, a, b); return t * t * (3 - 2 * t); }
   function measure() {
+    if (!stage) return;
     live = mq.matches;
     if (!live) { stage.removeAttribute('style'); stage.className = 'stage'; if (dock) dock.classList.remove('hold'); if (skip) skip.classList.remove('on'); return; }
     stage.style.setProperty('--S', (Math.hypot(innerWidth, innerHeight) / Math.max(1, one.offsetWidth) * 1.1).toFixed(2));
@@ -167,6 +205,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
   function scene() {
+    if (!stage) return;
     if (!live) return;
     var H = stage.offsetHeight, box = story.getBoundingClientRect(), p = lin(-box.top, 0, story.offsetHeight - H), st = stage.style, cl = stage.classList;
     st.setProperty('--p', p.toFixed(4));
@@ -174,6 +213,8 @@ document.addEventListener('DOMContentLoaded', function () {
     st.setProperty('--m2', seg(p, 0.52, 0.62).toFixed(4));
     st.setProperty('--b', lin(p, 0.63, 0.71).toFixed(4));
     st.setProperty('--c', seg(p, 0.71, 0.77).toFixed(4));
+    st.setProperty('--k', seg(p, 0.585, 0.63).toFixed(4));
+    cl.toggle('charge', p > 0.6 && p < 0.635);
     cl.toggle('past', p > 0.06);
     cl.toggle('a-in', p > 0.045);
     cl.toggle('b-in', p > 0.165);
@@ -196,6 +237,16 @@ document.addEventListener('DOMContentLoaded', function () {
   addEventListener('resize', function () { clearTimeout(again); again = setTimeout(remeasure, 150); });
   if (document.fonts) document.fonts.ready.then(remeasure);
   measure();
+
+  // The photo leans a little toward the pointer
+  var intro = $('.intro'), shot = $('.shot.photo');
+  if (fine && intro && shot) {
+    intro.addEventListener('pointermove', function (e) {
+      var r = intro.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      shot.style.setProperty('--ry', (x * 10).toFixed(2) + 'deg'); shot.style.setProperty('--rx', (y * -7).toFixed(2) + 'deg');
+    });
+    intro.addEventListener('pointerleave', function () { shot.style.setProperty('--ry', '0deg'); shot.style.setProperty('--rx', '0deg'); });
+  }
 
   // One scroll loop: the story and the nav
   var queued = false;

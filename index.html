@@ -112,6 +112,7 @@
 <main id="main">
 <section class="story" id="top" aria-label="Intro">
   <div class="stage">
+    <div class="aura" aria-hidden="true"><i class="ab"></i><i class="aa"></i></div>
     <div class="sc intro">
       <div class="shot photo">
         <img src="img/stage.webp" width="800" height="1200" alt="Dheeraj speaking into a microphone, holding a phone">
@@ -125,6 +126,7 @@
           <p class="bet b2">If I don’t, there’s something for you at the <a href="#contact">end of the page</a>.</p>
         </div>
       </div>
+      <span class="cue" aria-hidden="true">Scroll<i></i></span>
     </div>
 
     <div class="sc zones">
@@ -139,7 +141,7 @@
           <div class="in"><b>Business</b><span class="ic"><svg><use href="#i-mega"/></svg><svg><use href="#i-send"/></svg><svg><use href="#i-chart"/></svg></span></div>
         </div></div>
         <div class="lens"></div>
-        <div class="spark"><i style="--a:0deg"></i><i style="--a:36deg"></i><i style="--a:72deg"></i><i style="--a:108deg"></i><i style="--a:144deg"></i><i style="--a:180deg"></i><i style="--a:216deg"></i><i style="--a:252deg"></i><i style="--a:288deg"></i><i style="--a:324deg"></i><b class="ripple"></b></div>
+        <div class="spark"><i style="--a:0deg"></i><i style="--a:36deg"></i><i style="--a:72deg"></i><i style="--a:108deg"></i><i style="--a:144deg"></i><i style="--a:180deg"></i><i style="--a:216deg"></i><i style="--a:252deg"></i><i style="--a:288deg"></i><i style="--a:324deg"></i><b class="ripple"></b><b class="star"><svg viewBox="0 0 24 24"><path d="M12 1.5l2.4 8.1 8.1 2.4-8.1 2.4-2.4 8.1-2.4-8.1L1.5 12l8.1-2.4z"/></svg></b></div>
         <div class="one"></div>
       </div>
       <p class="line lb" data-words>On the other, <em class="kb">business</em> people make sure the company grows and the money keeps coming in.</p>
@@ -149,7 +151,7 @@
       </div>
     </div>
 
-    <div class="sc boom" aria-hidden="true"><div class="fill"></div><i class="wave"></i><i class="wave w2"></i><i class="flash"></i></div>
+    <div class="sc boom" aria-hidden="true"><div class="fill"></div><i class="wave"></i><i class="wave w2"></i><i class="flash"></i><i class="sh" style="--a:-3deg;--r:29vmax;--z:1.12"></i><i class="sh" style="--a:13deg;--r:38vmax;--z:0.89"></i><i class="sh" style="--a:33deg;--r:37vmax;--z:0.63"></i><i class="sh" style="--a:59deg;--r:28vmax;--z:0.67"></i><i class="sh" style="--a:79deg;--r:44vmax;--z:0.70"></i><i class="sh" style="--a:96deg;--r:40vmax;--z:1.36"></i><i class="sh" style="--a:121deg;--r:35vmax;--z:1.38"></i><i class="sh" style="--a:133deg;--r:45vmax;--z:0.83"></i><i class="sh" style="--a:154deg;--r:29vmax;--z:0.85"></i><i class="sh" style="--a:185deg;--r:30vmax;--z:1.07"></i><i class="sh" style="--a:202deg;--r:34vmax;--z:1.04"></i><i class="sh" style="--a:213deg;--r:27vmax;--z:0.76"></i><i class="sh" style="--a:243deg;--r:35vmax;--z:0.85"></i><i class="sh" style="--a:261deg;--r:36vmax;--z:0.84"></i><i class="sh" style="--a:285deg;--r:41vmax;--z:0.80"></i><i class="sh" style="--a:301deg;--r:38vmax;--z:1.30"></i><i class="sh" style="--a:324deg;--r:32vmax;--z:1.38"></i><i class="sh" style="--a:334deg;--r:35vmax;--z:1.21"></i><i class="rim"></i></div>
 
     <div class="sc map" id="map">
       <div class="mhead">
@@ -177,7 +179,7 @@
   <a class="skipintro" href="#work">Skip intro</a>
 </section>
 
-<section class="work" id="work" data-f="all"><div class="wrap">
+<section class="work" id="work" data-f="all" data-word="Work"><div class="wrap">
   <p class="eyebrow">Selected work</p>
   <h2>The work, by zone.</h2>
   <div class="filters" role="group" aria-label="Show work by zone">
@@ -279,7 +281,7 @@
   </ul>
 </div></section>
 
-<section class="exp" id="experience"><div class="wrap">
+<section class="exp" id="experience" data-word="Experience"><div class="wrap">
   <p class="eyebrow">Experience</p>
   <h2>Where I’ve worked.</h2>
   <ol class="tl">
@@ -291,7 +293,7 @@
   </ol>
 </div></section>
 
-<section class="life" id="life"><div class="wrap">
+<section class="life" id="life" data-word="Interests"><div class="wrap">
   <p class="eyebrow">Interests</p>
   <h2>Off the clock.</h2>
   <ul class="tiles" data-draw>
@@ -305,7 +307,7 @@
   </ul>
 </div></section>
 
-<section class="school" id="school"><div class="wrap">
+<section class="school" id="school" data-word="School"><div class="wrap">
   <p class="eyebrow">School and toolkit</p>
   <h2>School and certificates.</h2>
   <div class="kit">
