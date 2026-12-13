@@ -553,3 +553,19 @@ img.ci { clip-path:inset(var(--ci,0%) round 14px); scale:var(--is,1); }
 @media (max-width:767px) { .cards { grid-template-columns:minmax(0,1fr); } .card { min-width:0; } .kpi { box-sizing:border-box; } }
 .zl { fill:var(--zl,none); } .zr { fill:var(--zr,none); } .zm { fill:var(--zm,none); } /* classes, not style attributes: the live security policy blocks those */
 .hit.h1 { --c:12; --r:1; } .hit.h2 { --c:16; --r:5; } .hit.h3 { --c:12; --r:8; }
+
+/* Product internship pass: four results in one row, featured certificates, the closing gift */
+.proof { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .proof a { max-width:none; min-width:0; height:100%; }
+.topc { display:grid; gap:10px; margin:14px 0 0; padding:0; list-style:none; } .topc li { padding:16px 18px; border-radius:16px; background:var(--sf); box-shadow:inset 0 0 0 1px var(--hair2); }
+.topc b { display:block; line-height:1.3; } .topc span { display:block; margin-top:4px; font-size:0.8125rem; color:var(--dim); }
+.allc { margin-top:12px; }
+.gift { max-width:560px; margin:48px auto 0; padding:24px; border-radius:24px; background:rgba(20,20,22,0.82); box-shadow:inset 0 0 0 1px var(--hair2); text-align:center; }
+.gift h3 { margin:6px 0 8px; font-size:1.375rem; } .gift .row { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:16px; }
+@media (min-width:700px) { .topc { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (min-width:1280px) { .proof { grid-template-columns:repeat(4,minmax(0,1fr)); } .copy > * { max-width:min(60%,780px); } }
+@media (min-width:768px) { .story h1 { max-width:16ch; font-size:clamp(2.5rem,min(4.6vw,8vh),4.25rem); } }
+@media (max-width:767px) { .shot { max-width:190px; } .story h1 { font-size:2.125rem; line-height:1.05; } .story .bet { font-size:1rem; } .proof a { padding:10px 12px; } }
+/* phones: the buttons come before the four results, so Copy email is on the first screen */
+@media (max-width:767px) { .foot { display:flex; flex-direction:column; } .foot .row { order:1; margin-top:16px; } .foot .proof { order:2; margin-bottom:0; } }
+/* tablets: the photo sits above the text instead of behind it */
+@media (min-width:768px) and (max-width:999px) { .intro { display:block; min-height:0; padding-top:80px; } .shot { position:relative; top:0; left:0; right:auto; translate:none; width:100%; height:auto; max-width:240px; margin:0 auto; } .shade { display:none; } .copy { margin-top:-24px; padding-bottom:48px; } .copy > * { max-width:100%; } }
