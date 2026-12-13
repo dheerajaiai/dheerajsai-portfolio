@@ -1,7 +1,6 @@
 // Portfolio interactions. No libraries. The page is complete and readable without any of it.
 // Loaded in <head> so the "js" class lands before the first paint; everything else waits for the document.
-// Motion: the story at the top (hello, two zones roll in, merge, burst, a clock that deals out the timeline),
-// the interest icons drawing in, the gift reveal, and short card loops that play once when seen.
+// Motion: a quick rise as blocks arrive, the interest icons drawing in, and short card loops that play once when seen.
 document.documentElement.classList.add('js');
 document.addEventListener('DOMContentLoaded', function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -29,15 +28,29 @@ document.addEventListener('DOMContentLoaded', function () {
         work.setAttribute('data-f', f);
         fbtn.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
       }
-      if (document.startViewTransition && !reduce) document.startViewTransition(apply); else apply();
+      if (document.startViewTransition && !reduce && !work.classList.contains('hz')) document.startViewTransition(apply); else apply();
       var n = $$('.work [data-zone]').filter(function (c) { return f === 'all' || c.getAttribute('data-zone') === f; }).length;
       count.textContent = 'Showing ' + n + (n === 1 ? ' project' : ' projects');
     });
   });
 
-  // The phone bar stays out of the way during the story and once the gift is on screen
-  var dock = $('.dock'), gift = $('#contact');
-  if (dock && gift && 'IntersectionObserver' in window) new IntersectionObserver(function (l) { dock.classList.toggle('off', l[0].isIntersecting); }).observe(gift);
+  // A result in the hero always lands on its case study, even if a filter had hidden it
+  $$('.proof a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var all = $('.filters [data-f="all"]');
+      if (all && work.getAttribute('data-f') !== 'all') all.click();
+    });
+  });
+
+  // The phone bar stays out of the way while the intro's own buttons or the contact section are on screen
+  var dock = $('.dock'), near = {};
+  if (dock && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (l) {
+      l.forEach(function (e) { near[e.target.className] = e.isIntersecting; });
+      dock.classList.toggle('off', Object.keys(near).some(function (k) { return near[k]; }));
+    });
+    [$('.foot .row'), $('.proof'), $('#contact')].forEach(function (el) { if (el) io.observe(el); });
+  }
 
   // The gift: first the socials, with a cute line; a beat later, the promised skill
   var box = $('[data-gift]'), g2 = $('.g2');
@@ -70,22 +83,10 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
     $$('[data-draw]').forEach(function (g) { [].slice.call(g.children).forEach(function (c, i) { c.style.setProperty('--i', i); }); });
-    $$('.work .eyebrow,.work h2,.filters,.cards>*,.gt,.also>li,.exp .eyebrow,.exp h2,.tl>li,.life .eyebrow,.life h2,[data-draw],.tiles>li,.school .eyebrow,.school h2,.kit>*,.certs>h3,.cg>*,.hi .eyebrow,.hi .lead,.box,.polaroid').forEach(function (el) {
+    $$('.work .eyebrow,.filters,.cards>*,.gt,.also>li,.exp .eyebrow,.tl>li,.life .eyebrow,[data-draw],.tiles>li,.school .eyebrow,.kit>*,.think .memo,.allc,.hi .lead').forEach(function (el) {
       if (el.getBoundingClientRect().top < innerHeight * 0.95) return;
       el.classList.add(el.hasAttribute('data-draw') ? 'armed' : 'rv');
       rv.observe(el);
-    });
-    // The numbers count up to their real value, held at their final width so nothing moves
-    $$('.nums dd').forEach(function (dd) {
-      var m = dd.textContent.match(/^(\D*)(\d+)(\D*)$/), card = dd.closest('.rv');
-      if (!m || !card) return;
-      var n = +m[2]; dd.style.width = dd.offsetWidth + 'px'; dd.textContent = m[1] + '0' + m[3];
-      var prev = card._count;
-      card._count = function () {
-        if (prev) prev();
-        var t0 = performance.now() + 350;
-        (function step(t) { var k = Math.max(0, Math.min(1, (t - t0) / 1300)); dd.textContent = m[1] + Math.round(n * (1 - Math.pow(1 - k, 3))) + m[3]; if (k < 1) requestAnimationFrame(step); })(t0);
-      };
     });
   }
 
@@ -158,86 +159,6 @@ document.addEventListener('DOMContentLoaded', function () {
     loops.forEach(function (el) { seen.observe(el); });
   } else loops.forEach(function (el) { el.classList.remove('armed'); });
 
-  // The story. One progress value p (0 to 1) across the pinned section. The script of it:
-  //   0.01 to 0.05  hello fades up and away
-  //   0.04 to 0.15  the tech line reveals word by word; at 0.045 the tech circle rolls in from the left and bounces
-  //   0.16 to 0.28  the business line; at 0.165 the business circle rolls in from the right
-  //   0.30 to 0.42  the circles slide together (--m); when they touch, a burst of sparks and a ripple
-  //   0.39 to 0.53  "I work in all three."
-  //   0.52 to 0.62  all three fold into one circle (--m2)
-  //   0.63 to 0.71  the circle swells to fill the screen (--b); a flash and two shock waves
-  //   0.71 to 0.77  it clears to the map (--c); past 0.78 the clock spins and deals out the dots
-  // Rolls, bursts and the clock play in time once their point is crossed, so they never stutter under the wheel.
-  // Same media test as the CSS.
-  var mq = matchMedia('(min-width: 768px) and (min-height: 600px), (max-width: 767px) and (min-height: 640px)');
-  var story = $('.story'), stage = $('.stage'), one = $('.one'), clock = $('.clock'), skip = $('.skipintro'), live = false;
-  var dots = $$('.tline .dot'), words = { lt: [], lb: [] };
-  dots.forEach(function (d, i) { d.closest('li').style.setProperty('--i', i); d.style.setProperty('--i', i); });
-  $$('.tline li').forEach(function (li, i) { [].slice.call(li.querySelectorAll('a > *')).forEach(function (x) { x.style.setProperty('--i', i); }); });
-  $$('[data-words]').forEach(function (p) {
-    var list = words[p.classList.contains('lt') ? 'lt' : 'lb'], said = document.createElement('span'), shown = document.createElement('span');
-    said.className = 'sr'; said.textContent = p.textContent; shown.setAttribute('aria-hidden', 'true');
-    while (p.firstChild) shown.appendChild(p.firstChild);
-    p.appendChild(said); p.appendChild(shown);
-    (function wrap(node) {
-      [].slice.call(node.childNodes).forEach(function (n) {
-        if (n.nodeType === 3) {
-          var frag = document.createDocumentFragment();
-          n.textContent.split(/(\s+)/).forEach(function (t) { if (!t) return; if (!t.trim()) frag.appendChild(document.createTextNode(t)); else { var s = document.createElement('span'); s.className = 'w'; s.textContent = t; frag.appendChild(s); list.push(s); } });
-          node.replaceChild(frag, n);
-        } else wrap(n);
-      });
-    })(shown);
-  });
-  function lin(p, a, b) { return Math.max(0, Math.min(1, (p - a) / (b - a))); }
-  function seg(p, a, b) { var t = lin(p, a, b); return t * t * (3 - 2 * t); }
-  function measure() {
-    if (!stage) return;
-    live = mq.matches;
-    if (!live) { stage.removeAttribute('style'); stage.className = 'stage'; if (dock) dock.classList.remove('hold'); if (skip) skip.classList.remove('on'); return; }
-    stage.style.setProperty('--S', (Math.hypot(innerWidth, innerHeight) / Math.max(1, one.offsetWidth) * 1.1).toFixed(2));
-    var k = clock.getBoundingClientRect(), cx = k.left + k.width / 2, cy = k.top + k.height / 2, R = k.width * 0.37, n = dots.length;
-    dots.forEach(function (d, i) {
-      d.style.setProperty('--fx', '0px'); d.style.setProperty('--fy', '0px');
-      var r = d.getBoundingClientRect(), a = (720 * i * 140 / 1600) * Math.PI / 180;
-      d.style.setProperty('--fx', (cx + R * Math.sin(a) - (r.left + r.width / 2)).toFixed(1) + 'px');
-      d.style.setProperty('--fy', (cy - R * Math.cos(a) - (r.top + r.height / 2)).toFixed(1) + 'px');
-    });
-  }
-  function scene() {
-    if (!stage) return;
-    if (!live) return;
-    var H = stage.offsetHeight, box = story.getBoundingClientRect(), p = lin(-box.top, 0, story.offsetHeight - H), st = stage.style, cl = stage.classList;
-    st.setProperty('--p', p.toFixed(4));
-    st.setProperty('--m', seg(p, 0.30, 0.42).toFixed(4));
-    st.setProperty('--m2', seg(p, 0.52, 0.62).toFixed(4));
-    st.setProperty('--b', lin(p, 0.63, 0.71).toFixed(4));
-    st.setProperty('--c', seg(p, 0.71, 0.77).toFixed(4));
-    st.setProperty('--k', seg(p, 0.585, 0.63).toFixed(4));
-    cl.toggle('charge', p > 0.6 && p < 0.635);
-    cl.toggle('past', p > 0.06);
-    cl.toggle('a-in', p > 0.045);
-    cl.toggle('b-in', p > 0.165);
-    cl.toggle('met', p > 0.335);
-    cl.toggle('boomed', p > 0.64);
-    cl.toggle('tick', p > 0.78);
-    var a = Math.round(lin(p, 0.04, 0.15) * words.lt.length), b = Math.round(lin(p, 0.165, 0.28) * words.lb.length);
-    words.lt.forEach(function (w, i) { w.classList.toggle('on', i < a); });
-    words.lb.forEach(function (w, i) { w.classList.toggle('on', i < b); });
-    if (dock) dock.classList.toggle('hold', box.bottom > 0 && p < 1);
-    if (skip) skip.classList.toggle('on', box.top < H && p < 0.76);
-  }
-  if (skip) skip.addEventListener('click', function (e) {
-    if (!live) return;
-    e.preventDefault();
-    scrollTo({ top: story.offsetTop + (story.offsetHeight - stage.offsetHeight) * 0.84, behavior: 'instant' });
-  });
-  function remeasure() { measure(); scene(); }
-  var again;
-  addEventListener('resize', function () { clearTimeout(again); again = setTimeout(remeasure, 150); });
-  if (document.fonts) document.fonts.ready.then(remeasure);
-  measure();
-
   // The photo leans a little toward the pointer
   var intro = $('.intro'), shot = $('.shot.photo');
   if (fine && intro && shot) {
@@ -248,9 +169,9 @@ document.addEventListener('DOMContentLoaded', function () {
     intro.addEventListener('pointerleave', function () { shot.style.setProperty('--ry', '0deg'); shot.style.setProperty('--rx', '0deg'); });
   }
 
-  // One scroll loop: the story and the nav
+  // One scroll loop for the nav
   var queued = false;
-  function frame() { queued = false; scene(); nav(); }
+  function frame() { queued = false; nav(); }
   function queue() { if (!queued) { queued = true; requestAnimationFrame(frame); } }
   addEventListener('scroll', queue, { passive: true }); frame();
 });
