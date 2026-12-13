@@ -551,3 +551,5 @@ img.ci { clip-path:inset(var(--ci,0%) round 14px); scale:var(--is,1); }
 .zone.b { color:#ff6b70; }
 /* one column that can shrink, so a long line never pushes a case study off a phone screen */
 @media (max-width:767px) { .cards { grid-template-columns:minmax(0,1fr); } .card { min-width:0; } .kpi { box-sizing:border-box; } }
+.zl { fill:var(--zl,none); } .zr { fill:var(--zr,none); } .zm { fill:var(--zm,none); } /* classes, not style attributes: the live security policy blocks those */
+.hit.h1 { --c:12; --r:1; } .hit.h2 { --c:16; --r:5; } .hit.h3 { --c:12; --r:8; }
