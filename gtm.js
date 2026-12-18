@@ -20,7 +20,7 @@
       p.a = reduce ? t : p.a + (t - p.a) * 0.14;
       if (Math.abs(t - p.a) > 0.01) more = true;
       var near = Math.max(0, 1 - Math.hypot(p.x - px, p.y - py) / 90);
-      x.globalAlpha = p.a; x.fillStyle = mask && hit ? '#e0383f' : '#cfd1d2';
+      x.globalAlpha = p.a; x.fillStyle = mask && hit ? '#8e1f1a' : '#a99d88';
       x.beginPath(); x.arc(p.x, p.y, 3 + (mask && hit ? 2 : 0) + near * 5, 0, Math.PI * 2); x.fill();
     });
     raf = more ? requestAnimationFrame(draw) : 0;
