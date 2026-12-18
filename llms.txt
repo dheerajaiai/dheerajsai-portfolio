@@ -1,6 +1,6 @@
 # Dheeraj Sai Samineni
 
-Looking for: Summer 2027 Product Management Internships (Bengaluru, Hyderabad, Mumbai, NCR).
+Looking for: Summer 2027 Product Management Internships (Hyderabad first, then Bengaluru, Mumbai, NCR).
 
 > Third year B.Tech IT, Manipal Institute of Technology, Bengaluru, graduating 2028, from Hyderabad. Builds products, measures them and takes them to people.
 
@@ -14,7 +14,7 @@ Looking for: Summer 2027 Product Management Internships (Bengaluru, Hyderabad, M
 
 - Qsome AI, GTM Intern, June 2026 to November 2026. Built an end to end qualification workflow using hiring into budget roles, leadership changes and expansion.
 - Octo: third place (second runners up) at Hack Sprint 2026 by CDN (Commudle Developer Network). An assistant that sits in a group chat, remembers announcements and answers by direct message. Dheeraj came up with the product, designed the app and pitched it; a friend built it.
-- ONYX: a secured credit card that lets students in India build a credit history from 18. Concept stage, pitched at startup competitions.
+- ONYX (2026): a secured credit card that lets students in India build a credit history from 18. Concept stage, pitched at startup competitions.
 - SCOUT: evidence-backed company change intelligence in Next.js and TypeScript. The model extracts events from live search; code checks each claim against its source and does the scoring. 97% event accuracy on 20 companies in the second benchmark, human-audited. Live demo https://scout.dheerajsai.com, case study https://scout.dheerajsai.com/case-study, MCP server https://scout.dheerajsai.com/mcp (Claude, Codex)
 
 ## Campaign
@@ -47,7 +47,6 @@ Looking for: Summer 2027 Product Management Internships (Bengaluru, Hyderabad, M
 
 - Website: https://dheerajsai.com/
 - GTM case study: https://dheerajsai.com/gtm.html
-- Résumé: https://dheerajsai.com/resume.pdf
 - GitHub: https://github.com/dheerajaiai
 - LinkedIn: https://www.linkedin.com/in/dheeraj-sai-samineni
 - Email: dheeraj@dheerajsai.com
