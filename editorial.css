@@ -262,11 +262,6 @@ section[id], article[id], footer[id] { scroll-margin-top: 40px; }
 .fig p { margin: 0; font-size: 14px; line-height: 1.35; }
 .fig--octo p { max-width: 82%; padding: 9px 13px; background: var(--paper); border-radius: 12px 12px 12px 2px; }
 .fig--octo p + p { align-self: flex-end; background: var(--ink); color: var(--paper); border-radius: 12px 12px 2px 12px; }
-.fig--onyx { background: var(--ink); color: var(--paper); justify-content: space-between; }
-.fig--onyx .fig__b { font-family: var(--serif); font-size: 30px; line-height: 1; }
-.fig--onyx dl { margin: 0; display: flex; justify-content: space-between; gap: 12px; }
-.fig--onyx dt { font-size: 12px; color: #c9bfae; }
-.fig--onyx dd { margin: 0; font-family: var(--mono); font-size: 20px; line-height: 1.3; }
 .rec p { margin: 4px 0 0; max-width: 54ch; }
 .rec li { padding: 16px 0 18px; }
 .bs__score .bs__trend { font-size: 12px; }
@@ -305,3 +300,102 @@ footer.top > div { border-bottom: 0; border-top: 1px solid var(--rule); }
 @media (min-width: 701px) and (max-width: 1000px) { .brief:nth-child(3)::before { content: none; } }
 /* scripts off: the arc still shows each score */
 html:not(.js) .bs__arc--on { stroke-dashoffset: 35; }
+
+/* ---- 21 Dec 2026: the work on the first screen ---- */
+.now { display: block; }
+.now img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 0 0; border: 1px solid var(--rule); margin-bottom: 14px; transition: box-shadow 0.4s var(--ease), transform 0.4s var(--ease); }
+.toc .now { display: block; padding: 0 0 18px; }
+.toc .now span { display: block; padding: 0; font-family: "Figtree", sans-serif; font-weight: 400; color: var(--ink); }
+.toc .now .now__t { font-family: var(--serif); font-size: 40px; line-height: 1; margin-bottom: 6px; }
+.toc .now .now__d { font-size: 15px; line-height: 1.4; }
+.toc .now .now__go { font-size: 15px; font-weight: 600; color: var(--red); margin-top: 10px; }
+.toc .now i { font-family: "Figtree", system-ui, sans-serif; font-style: normal; display: inline-block; transition: transform 0.25s var(--ease); }
+.toc li a { display: block; padding: 11px 0; font-size: 19px; }
+.feature__go { margin-top: 26px; }
+.briefs__g { grid-template-columns: repeat(3, 1fr); }
+@media (hover: hover) and (pointer: fine) { .now:hover img { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(23, 20, 15, 0.6); } .now:hover .now__go i { transform: translate(2px, -2px); } }
+@media (max-width: 1000px) {
+  .toc .now { display: grid; grid-template-columns: 240px 1fr; grid-template-rows: auto auto 1fr; gap: 0 20px; }
+  .now img { grid-row: 1 / 4; margin: 0; }
+}
+@media (min-width: 701px) and (max-width: 1000px) { .briefs__g { grid-template-columns: repeat(3, 1fr); } .brief:nth-child(3)::before { content: "" !important; } .brief__h { font-size: 32px; } }
+@media (max-width: 700px) {
+  .briefs__g { grid-template-columns: 1fr; }
+  .lead .toc { order: 1; margin-top: 32px; } .lead .lead__ph { order: 2; }
+  .toc .now { grid-template-columns: 132px 1fr; gap: 0 16px; }
+  .toc .now .now__t { font-size: 34px; }
+}
+
+/* ---- ONYX: black stone, engraved lines, one metal ---- */
+.onyx { --bone: #f2ead9; --metal: #cdb68a; background: linear-gradient(90deg, rgba(9, 8, 7, 0.94) 8%, rgba(9, 8, 7, 0.55) 48%, transparent 72%), linear-gradient(0deg, #090807 4%, transparent 30%), #090807 url("img/onyx-stone.svg") 50% 50% / cover no-repeat; color: var(--bone); overflow: clip; }
+.onyx__in { max-width: 1440px; margin: 0 auto; padding: clamp(88px, 13vh, 150px) var(--pad) 48px; display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: 72px clamp(32px, 5vw, 88px); align-items: center; }
+.onyx__k { margin: 0 0 26px; font-size: 14px; font-weight: 600; color: var(--metal); }
+.onyx__h { font-family: var(--serif); font-weight: 400; font-size: clamp(60px, 7.6vw, 128px); line-height: 0.9; letter-spacing: -0.03em; margin: 0 0 26px; text-wrap: balance; }
+.onyx__h em { color: var(--metal); }
+.onyx__d { margin: 0 0 34px; font-size: 18px; line-height: 1.55; max-width: 40ch; color: #d8cfbd; }
+.onyx__name { margin: 0 0 34px; max-width: 400px; }
+.onyx__name label { display: block; font-size: 14px; font-weight: 600; color: var(--metal); }
+.onyx__name input { width: 100%; padding: 8px 0 10px; border: 0; border-bottom: 1px solid rgba(205, 182, 138, 0.6); border-radius: 0; background: none; color: var(--bone); font-family: var(--serif); font-size: 32px; line-height: 1.2; transition: border-color 0.2s; }
+.onyx__name input::placeholder { color: #8f8572; opacity: 1; }
+.onyx__name input:focus { border-color: var(--bone); }
+.onyx__name p { margin: 8px 0 0; font-size: 14px; color: #a89d89; }
+.onyx :focus-visible { outline-color: var(--metal); }
+.btn--bone { background: var(--bone); color: #0b0a08; }
+.btn--bone:hover { background: var(--metal); color: #0b0a08; }
+.btn--line { background: transparent; color: var(--bone); box-shadow: inset 0 0 0 1px rgba(242, 234, 217, 0.45); }
+.btn--line:hover { background: rgba(242, 234, 217, 0.1); }
+
+.onyx__stage { perspective: 1500px; padding: 0 18px 0 0; }
+.nw { white-space: nowrap; }
+.oc { --mx: 50%; position: relative; display: block; width: 100%; aspect-ratio: 860 / 542; container-type: inline-size; border-radius: 4.6cqw; border-radius: clamp(14px, 2.3vw, 34px); transform: rotateX(9deg) rotateY(-15deg) rotate(2deg); transform-style: preserve-3d; will-change: transform; background: #100e0c; box-shadow: -1px 1px 0 #6e5f43, -2px 2px 0 #4c412d, -3px 4px 0 #2a2419, -40px 60px 90px -20px rgba(0, 0, 0, 0.9), 0 0 120px -30px rgba(205, 182, 138, 0.28); }
+.oc > span { position: absolute; }
+.oc__stone, .oc__lines, .oc__sheen { inset: 0; border-radius: inherit; }
+.oc__stone { background: url("img/onyx-stone.svg") 72% 38% / 190% auto, linear-gradient(118deg, #26221d 0%, #131110 38%, #080706 62%, #1d1915 100%); }
+.oc__lines { --a: #8b744c; --b: #f3e3bd; background: linear-gradient(112deg, var(--a) 0%, var(--a) 28%, var(--b) 48%, var(--a) 66%, var(--b) 84%, var(--a) 100%) var(--mx) 0 / 220% 100%; -webkit-mask: url("img/onyx-lines.svg") 0 0 / 100% 100% no-repeat; mask: url("img/onyx-lines.svg") 0 0 / 100% 100% no-repeat; }
+.oc__sheen { background: linear-gradient(112deg, transparent 38%, rgba(255, 246, 224, 0.13) 50%, transparent 62%) var(--mx) 0 / 260% 100% no-repeat; }
+.oc__mark, .oc__name, .oc__lvl { font-family: var(--serif); line-height: 1; color: #ead9b3; text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.9), 0 1px 0 rgba(255, 240, 205, 0.2); white-space: nowrap; }
+.oc__mark { left: 7%; top: 11%; font-size: 13.5cqw; letter-spacing: -0.02em; }
+.oc__chip { left: 7.4%; top: 44%; width: 10.4%; aspect-ratio: 1.32; border-radius: 1.3cqw; background: linear-gradient(90deg, transparent 32%, #4a3d25 32% 34%, transparent 34% 66%, #4a3d25 66% 68%, transparent 68%), linear-gradient(0deg, transparent 32%, #4a3d25 32% 35%, transparent 35% 65%, #4a3d25 65% 68%, transparent 68%), linear-gradient(135deg, #a88e5e, #ecdcb4 45%, #9a8154); }
+.oc__name { left: 7.4%; bottom: 10.5%; font-size: 6.4cqw; max-width: 62%; overflow: hidden; text-overflow: ellipsis; padding: 0.1em 0; }
+.oc__lvl { right: 7.4%; bottom: 11.5%; font-size: 4.4cqw; font-style: italic; }
+.oc__ticks { left: 7.4%; right: 7.4%; bottom: 25%; display: grid; grid-template-columns: repeat(18, 1fr); gap: 1cqw; }
+.oc__ticks i { height: 0.7cqw; background: rgba(234, 217, 179, 0.2); transition: background 0.3s var(--ease); }
+.oc__ticks i.on { background: #ead9b3; }
+/* the metal warms as the level rises */
+.oc[data-level="start"] .oc__lines { --a: #55514b; --b: #c9c4ba; }
+.oc[data-level="start"] .oc__mark, .oc[data-level="start"] .oc__name, .oc[data-level="start"] .oc__lvl { color: #cfcac0; }
+.oc[data-level="select"] .oc__lines { --a: #75503a; --b: #e8b996; }
+.oc[data-level="select"] .oc__mark, .oc[data-level="select"] .oc__name, .oc[data-level="select"] .oc__lvl { color: #e5bd9f; }
+.oc[data-level="select"] .oc__ticks i.on { background: #e5bd9f; }
+
+.onyx__levels { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(205, 182, 138, 0.4); }
+.onyx__levels button { position: relative; text-align: left; padding: 22px 0 24px; transition: transform 0.16s var(--ease); }
+.onyx__levels button + button { padding-left: 28px; }
+.onyx__levels button::before { content: ""; position: absolute; left: 0; right: 0; top: -2px; height: 3px; background: var(--metal); transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.45s var(--ease); }
+.onyx__levels button[aria-pressed="true"]::before { transform: scaleX(1); }
+.onyx__levels b { display: block; font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 3.4vw, 52px); line-height: 1; margin-bottom: 8px; color: #a89d89; transition: color 0.25s; }
+.onyx__levels span { font-size: 15px; color: #b9ae9a; }
+.onyx__levels button[aria-pressed="true"] b { color: var(--bone); }
+.onyx__levels button:active { transform: scale(0.985); }
+@media (hover: hover) and (pointer: fine) { .onyx__levels button:hover b { color: var(--bone); } }
+.onyx__foot { grid-column: 1 / -1; margin: -36px 0 0; max-width: 78ch; font-size: 14px; color: #a89d89; }
+
+.js .oc { opacity: 0; transform: translateY(60px) rotateX(24deg) rotateY(-32deg) rotate(5deg); transition: opacity 0.7s var(--ease), transform 1.3s var(--ease); }
+.js .oc.is-in, .js-safe .oc { opacity: 1; transform: rotateX(9deg) rotateY(-15deg) rotate(2deg); }
+.oc.is-sweep .oc__sheen { animation: sweep 0.9s var(--ease); }
+@keyframes sweep { from { background-position: 130% 0; } to { background-position: -30% 0; } }
+@media (prefers-reduced-motion: reduce) { .js .oc, .js .oc.is-in { opacity: 1; transform: rotateX(9deg) rotateY(-15deg) rotate(2deg); } }
+@media (max-width: 1000px) {
+  .onyx__in { grid-template-columns: 1fr; gap: 48px; padding-top: 80px; }
+  .onyx__stage { max-width: 620px; order: -1; }
+  .onyx__foot { margin-top: -20px; }
+}
+@media (max-width: 700px) {
+  .onyx__stage { padding: 0 6px; }
+  .onyx__levels { grid-template-columns: 1fr; border-top: 0; }
+  .onyx__levels button, .onyx__levels button + button { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(205, 182, 138, 0.4); }
+  .onyx__levels b { margin: 0; } .onyx__levels span { text-align: right; font-size: 14px; }
+}
+/* the sticky bar covers the full width, so it holds over the black section too */
+.nav { max-width: none; padding-inline: max(var(--pad), calc((100vw - 1440px) / 2 + var(--pad))); }
+.brief p, .onyx__d, .onyx__foot { text-wrap: pretty; }

@@ -28,7 +28,7 @@
  "@context": "https://schema.org",
  "@graph": [
   { "@type": "WebSite", "@id": "https://dheerajsai.com/#website", "url": "https://dheerajsai.com/", "name": "Dheeraj Sai Samineni", "inLanguage": "en" },
-  { "@type": "ProfilePage", "@id": "https://dheerajsai.com/#page", "url": "https://dheerajsai.com/", "isPartOf": { "@id": "https://dheerajsai.com/#website" }, "dateModified": "2026-12-19", "mainEntity": { "@id": "https://dheerajsai.com/#person" } },
+  { "@type": "ProfilePage", "@id": "https://dheerajsai.com/#page", "url": "https://dheerajsai.com/", "isPartOf": { "@id": "https://dheerajsai.com/#website" }, "dateModified": "2026-12-21", "mainEntity": { "@id": "https://dheerajsai.com/#person" } },
   {
    "@type": "Person", "@id": "https://dheerajsai.com/#person", "name": "Dheeraj Sai Samineni", "url": "https://dheerajsai.com/",
    "image": "https://dheerajsai.com/img/me.webp", "email": "mailto:dheeraj@dheerajsai.com",
@@ -51,7 +51,7 @@
   <div class="mast__top"><span>The Samineni Review</span><span>Product · Go-to-market</span><span>Open to Summer 2027 internships</span></div>
   <p class="mast__title"><a href="#top">Dheeraj Sai Samineni</a></p>
 </header>
-<nav class="nav" aria-label="Main"><div class="nav__in"><a href="#work">SCOUT</a><a href="#briefs">Products</a><a href="#market">Market</a><a class="nav__wide" href="#profile">Profile</a><a href="#record">Experience</a><a href="#letters">Contact</a></div></nav>
+<nav class="nav" aria-label="Main"><div class="nav__in"><a href="#work">SCOUT</a><a href="#onyx">ONYX</a><a href="#briefs">Products</a><a class="nav__wide" href="#market">Market</a><a class="nav__wide" href="#profile">Profile</a><a href="#record">Experience</a><a href="#letters">Contact</a></div></nav>
 
 <main id="top">
   <section class="lead" aria-labelledby="hero-h">
@@ -71,23 +71,28 @@
     <figure class="lead__ph">
       <img src="img/stage.webp" alt="Dheeraj Sai Samineni speaking into a microphone on a stage" width="800" height="1200" fetchpriority="high">
     </figure>
-    <aside class="toc" aria-label="In this issue">
-      <p class="kicker">In this issue</p>
+    <aside class="toc" aria-labelledby="w-h">
+      <h2 class="kicker" id="w-h">The work</h2>
+      <a class="now" href="https://scout.dheerajsai.com">
+        <img src="img/work/scout-window.webp" alt="SCOUT showing its saved brief on Razorpay" width="720" height="450">
+        <span class="now__t">SCOUT</span>
+        <span class="now__d">Company research with every claim checked.</span>
+        <span class="now__go">Open the live product <i aria-hidden="true">↗</i></span>
+      </a>
       <ol>
-        <li><a href="#work"><span>01</span>SCOUT: AI reads, code counts</a></li>
-        <li><a href="#briefs"><span>02</span>Four more products, in brief</a></li>
-        <li><a href="#market"><span>03</span>The market: two stories</a></li>
-        <li><a href="#opinion"><span>04</span>Opinion: it's the list</a></li>
-        <li><a href="#profile"><span>05</span>Profile: an easier way</a></li>
+        <li><a href="#onyx">ONYX, a student credit card</a></li>
+        <li><a href="#briefs">Octo, ship-or-kill, Rize Compass</a></li>
+        <li><a href="#market">Two go-to-market stories</a></li>
       </ol>
     </aside>
   </section>
 
   <article class="feature" id="work" aria-labelledby="f-h">
     <header class="feature__head" data-reveal>
-      <p class="kicker">Feature · Company research · 2026</p>
+      <p class="kicker">Main project · Live · 2026</p>
       <h2 id="f-h" class="feature__h">SCOUT: AI reads, code counts</h2>
       <p class="deck">Briefs on what changed at a company, where every cited claim is checked against its source page.</p>
+      <div class="acts acts--c feature__go"><a class="btn" href="https://scout.dheerajsai.com">Open SCOUT ↗</a><a class="btn btn--o" href="https://scout.dheerajsai.com/case-study">Read the case study</a></div>
     </header>
     <figure class="bs" data-reveal aria-label="Four saved SCOUT briefs">
       <figcaption class="bs__head"><span class="kicker">Saved briefs · test run of 18 Dec 2026</span><span class="bs__note">Scores, counts and headlines from SCOUT. Pick a company.</span></figcaption>
@@ -179,7 +184,6 @@
       <div class="col">
         <h3 class="sub">The outcome</h3>
         <p>97% event accuracy across 20 companies in its second benchmark, human-audited. Live, and callable from Claude and Codex as an MCP server.</p>
-        <p class="links"><a class="lk" href="https://scout.dheerajsai.com">Open SCOUT</a> · <a class="lk" href="https://scout.dheerajsai.com/case-study">Read the case study</a></p>
       </div>
     </div>
     <aside class="pull" data-reveal>
@@ -188,8 +192,36 @@
     </aside>
   </article>
 
+  <section class="onyx" id="onyx" aria-labelledby="o-h">
+    <div class="onyx__in">
+      <div class="onyx__text">
+        <p class="onyx__k">ONYX · Fintech concept · 2026</p>
+        <h2 id="o-h" class="onyx__h">Carry your <em>own</em> name.</h2>
+        <p class="onyx__d">A credit card for students in India, from 18. Not an <span class="nw">add-on</span> to a parent’s card. Yours, with three levels to climb.</p>
+        <div class="onyx__name"><label for="onyx-name">Put your name on it</label><input id="onyx-name" type="text" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Your name" aria-describedby="onyx-note"><p id="onyx-note">It stays on this page. Nothing is sent.</p></div>
+        <div class="acts"><a class="btn btn--bone" href="https://onyx-website-pi.vercel.app">Open ONYX ↗</a><a class="btn btn--line" href="https://onyx-website-pi.vercel.app/case-study">Read the case study</a></div>
+      </div>
+      <div class="onyx__stage" data-stage>
+        <div class="oc" data-level="signature" role="img" aria-label="ONYX card, Signature level">
+          <span class="oc__stone"></span><span class="oc__lines"></span><span class="oc__sheen"></span>
+          <span class="oc__mark">ONYX</span>
+          <span class="oc__chip"></span>
+          <span class="oc__name" data-name>Your Name</span>
+          <span class="oc__lvl" data-lvl>Signature</span>
+          <span class="oc__ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        </div>
+      </div>
+      <div class="onyx__levels" role="group" aria-label="Choose a card level">
+        <button type="button" data-l="start" data-m="0" aria-pressed="false"><b>Start</b><span>From ₹1,500</span></button>
+        <button type="button" data-l="select" data-m="9" aria-pressed="false"><b>Select</b><span>₹10,000, or 9 months on time</span></button>
+        <button type="button" data-l="signature" data-m="18" aria-pressed="true"><b>Signature</b><span>₹25,000, or 18 months on time</span></button>
+      </div>
+      <p class="onyx__foot">The deposit is the student’s own, and the limit is 90% of it. They get it back at the end, less anything they owe. I designed ONYX and pitched it at startup competitions. No card has been issued.</p>
+    </div>
+  </section>
+
   <section class="briefs" id="briefs" aria-labelledby="b-h">
-    <header class="sec"><p class="kicker">In brief</p><h2 id="b-h" class="sec__h">Four more products</h2></header>
+    <header class="sec"><p class="kicker">In brief</p><h2 id="b-h" class="sec__h">Three more products</h2></header>
     <div class="briefs__g">
       <article class="brief" data-reveal>
         <figure class="fig fig--octo"><p>What is my schedule next week?</p><p>Octo answers from what was said in the group.</p></figure>
@@ -197,13 +229,6 @@
         <h3 class="brief__h">Octo</h3>
         <p>Announcements in a group chat get buried. Octo lives in the chat, answers by direct message and reads only the groups it is added to. I defined the product and pitched it; a friend built it.</p>
         <p class="brief__f">Third place, Hack Sprint 2026</p>
-      </article>
-      <article class="brief" data-reveal>
-        <figure class="fig fig--onyx"><p class="fig__b">ONYX</p><dl><div><dt>Deposit</dt><dd>₹5,000</dd></div><div><dt>Limit</dt><dd>₹4,500</dd></div></dl></figure>
-        <p class="kicker">Fintech concept · 2026</p>
-        <h3 class="brief__h">ONYX</h3>
-        <p>A secured card for students aged 18 to 23. The student puts down a deposit from ₹1,500 in their own name, and the limit is 90% of it. Paying on time builds a credit history. They get the deposit back at the end, less anything they owe.</p>
-        <p class="brief__f">Pitched at startup competitions</p>
       </article>
       <article class="brief" data-reveal>
         <figure><img src="img/work/shipkill-800.webp" alt="The ship-or-kill project site" width="800" height="500" loading="lazy"></figure>
@@ -290,5 +315,6 @@
 <script src="vendor/lenis.min.js" defer></script>
 <script src="x-common.js" defer></script>
 <script src="editorial.js" defer></script>
+<script src="onyx.js" defer></script>
 </body>
 </html>
