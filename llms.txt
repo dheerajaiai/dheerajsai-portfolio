@@ -7,7 +7,6 @@ Looking for: Summer 2027 internships (Hyderabad first, then Bengaluru, Mumbai, N
 ## Projects
 
 - ship-or-kill: open source AI agent skill for project pre-mortems, with a Python calculator. https://github.com/dheerajaiai/ship-or-kill
-- Rize Compass: independent data brief in JavaScript from public data on Razorpay Rize. Not a Razorpay product. https://dheerajaiai.github.io/rize-compass/
 - ElectIQ: election process education app built for Google Prompt Wars 2025.
 
 ## Work

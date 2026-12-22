@@ -312,13 +312,13 @@ html:not(.js) .bs__arc--on { stroke-dashoffset: 35; }
 .toc .now i { font-family: "Figtree", system-ui, sans-serif; font-style: normal; display: inline-block; transition: transform 0.25s var(--ease); }
 .toc li a { display: block; padding: 11px 0; font-size: 19px; }
 .feature__go { margin-top: 26px; }
-.briefs__g { grid-template-columns: repeat(3, 1fr); }
+.briefs__g { grid-template-columns: repeat(2, 1fr); }
 @media (hover: hover) and (pointer: fine) { .now:hover img { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(23, 20, 15, 0.6); } .now:hover .now__go i { transform: translate(2px, -2px); } }
 @media (max-width: 1000px) {
   .toc .now { display: grid; grid-template-columns: 240px 1fr; grid-template-rows: auto auto 1fr; gap: 0 20px; }
   .now img { grid-row: 1 / 4; margin: 0; }
 }
-@media (min-width: 701px) and (max-width: 1000px) { .briefs__g { grid-template-columns: repeat(3, 1fr); } .brief:nth-child(3)::before { content: "" !important; } .brief__h { font-size: 32px; } }
+@media (min-width: 701px) and (max-width: 1000px) { .briefs__g { grid-template-columns: repeat(2, 1fr); } .brief__h { font-size: 32px; } }
 @media (max-width: 700px) {
   .briefs__g { grid-template-columns: 1fr; }
   .lead .toc { order: 1; margin-top: 32px; } .lead .lead__ph { order: 2; }
