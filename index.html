@@ -175,47 +175,36 @@
     <div class="cols3">
       <div class="col">
         <h3 class="sub">The problem</h3>
-        <p class="drop">Company news is noisy, and AI research tools invent citations or treat thin coverage like a trend.</p>
+        <p>Company news is noisy, and AI research tools invent citations or treat thin coverage like a trend.</p>
       </div>
       <div class="col">
         <h3 class="sub">The decision</h3>
         <p>AI reads; code counts. Code checks every cited claim against its source page and says when coverage is thin.</p>
+        <p class="col__s">Benchmarked three times on 20 companies: twice human-audited, once AI-graded.</p>
       </div>
-      <div class="col">
+      <div class="col col--out">
         <h3 class="sub">The outcome</h3>
-        <p>97% event accuracy across 20 companies in its second benchmark, human-audited. Live, and callable from Claude and Codex as an MCP server.</p>
+        <p class="col__n"><span data-count="97">97</span>%</p>
+        <p>Event accuracy across 20 companies in the second benchmark, human-audited.</p>
+        <p class="col__s">Live, and callable from Claude and Codex as a remote MCP server.</p>
       </div>
     </div>
-    <aside class="pull" data-reveal>
-      <p class="pull__n"><span data-count="97">97</span>%</p>
-      <p class="pull__t">event accuracy in the second benchmark: 20 companies, human-audited.</p>
-    </aside>
   </article>
 
   <section class="onyx" id="onyx" aria-labelledby="o-h">
     <div class="onyx__in">
-      <div class="onyx__text">
+      <div class="onyx__text" data-reveal>
         <p class="onyx__k">ONYX · Fintech concept · 2026</p>
         <h2 id="o-h" class="onyx__h">Start your credit history <em>at 18</em>.</h2>
         <p class="onyx__d">No job. No payslip. Just ₹1,500 of your own and a quick money quiz. A student credit card for India where every bill paid on time polishes your stone, from a rough pebble to onyx.</p>
-        <div class="onyx__name"><label for="onyx-name">Put your name on it</label><input id="onyx-name" type="text" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Your name" aria-describedby="onyx-note"><p id="onyx-note">It stays on this page. Nothing is sent.</p></div>
         <div class="acts"><a class="btn btn--bone" href="https://onyx-website-pi.vercel.app/case-study">Read the case study ↗</a><a class="btn btn--line" href="https://onyx-website-pi.vercel.app">Open ONYX ↗</a></div>
       </div>
-      <div class="onyx__stage" data-stage>
-        <div class="oc" data-level="signature" role="img" aria-label="ONYX card, Signature level">
-          <span class="oc__stone"></span><span class="oc__lines"></span><span class="oc__sheen"></span>
-          <span class="oc__mark">ONYX</span>
-          <span class="oc__chip"></span>
-          <span class="oc__name" data-name>Your Name</span>
-          <span class="oc__lvl" data-lvl>Signature</span>
-          <span class="oc__ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        </div>
-      </div>
-      <div class="onyx__levels" role="group" aria-label="Choose a card level">
-        <button type="button" data-l="start" data-m="0" aria-pressed="false"><img class="onyx__peb" src="img/onyx-rough.webp" alt="" width="233" height="240" loading="lazy" decoding="async"><b>Start</b><span>From ₹1,500</span></button>
-        <button type="button" data-l="select" data-m="9" aria-pressed="false"><img class="onyx__peb" src="img/onyx-half.webp" alt="" width="236" height="240" loading="lazy" decoding="async"><b>Select</b><span>₹10,000, or 9 months on time</span></button>
-        <button type="button" data-l="signature" data-m="18" aria-pressed="true"><img class="onyx__peb" src="img/onyx-onyx.webp" alt="" width="223" height="240" loading="lazy" decoding="async"><b>Signature</b><span>₹25,000, or 18 months on time</span></button>
-      </div>
+      <figure class="onyx__hero"><img src="img/onyx-hero.webp" alt="The ONYX pebble in glowing honey onyx, celebrating" width="736" height="792" loading="lazy" decoding="async"></figure>
+      <ol class="onyx__levels" aria-label="The three levels">
+        <li><img src="img/onyx-rough.webp" alt="" width="233" height="240" loading="lazy" decoding="async"><b>Start</b><span>From ₹1,500</span></li>
+        <li><img src="img/onyx-half.webp" alt="" width="236" height="240" loading="lazy" decoding="async"><b>Select</b><span>₹10,000, or 9 months on time</span></li>
+        <li><img src="img/onyx-onyx.webp" alt="" width="223" height="240" loading="lazy" decoding="async"><b>Signature</b><span>₹25,000, or 18 months on time</span></li>
+      </ol>
       <p class="onyx__foot">The deposit is the student’s own, and the limit is 90% of it. They get it back at the end, less anything they owe. I designed ONYX, its brand and its site, and pitched it at startup competitions. No card has been issued.</p>
     </div>
   </section>
@@ -224,14 +213,23 @@
     <header class="sec"><p class="kicker">In brief</p><h2 id="b-h" class="sec__h">Two more products</h2></header>
     <div class="briefs__g">
       <article class="brief" data-reveal>
-        <figure class="fig fig--octo"><p>What is my schedule next week?</p><p>Octo answers from what was said in the group.</p></figure>
+        <figure class="fig fig--octo" aria-hidden="true">
+          <span class="fig__k">Group chat</span>
+          <i class="fig__line"></i><i class="fig__line fig__line--s"></i><i class="fig__line"></i>
+          <p class="fig__me">What is my schedule next week?</p>
+          <p class="fig__bot"><b>Octo · direct message</b>Answers from what was said in the group.</p>
+        </figure>
         <p class="kicker">Hackathon · 2026</p>
         <h3 class="brief__h">Octo</h3>
         <p>Announcements in a group chat get buried. Octo lives in the chat, answers by direct message and reads only the groups it is added to. I defined the product and pitched it; a friend built it.</p>
         <p class="brief__f">Third place, Hack Sprint 2026</p>
       </article>
       <article class="brief" data-reveal>
-        <figure><img src="img/work/shipkill-800.webp" alt="The ship-or-kill project site" width="800" height="500" loading="lazy"></figure>
+        <figure class="fig fig--sok" aria-hidden="true">
+          <span class="fig__k">Pre-mortem</span>
+          <p class="fig__q">Should I build this?</p>
+          <span class="fig__v"><i>Go</i><i class="is">Go with cuts</i><i>Pause</i><i>Kill</i></span>
+        </figure>
         <p class="kicker">Open source · 2026</p>
         <h3 class="brief__h">ship-or-kill</h3>
         <p>A pre-mortem before you build, with four verdicts: Go, Go with cuts, Pause or Kill. MIT, with tests.</p>
@@ -260,7 +258,7 @@
 
   <section class="opinion" id="opinion" aria-label="Opinion: a note on outbound">
     <p class="kicker">Opinion</p>
-    <blockquote class="opinion__q" data-words>“Most outbound teams spend their energy writing better emails. The problem usually isn't the email. <em>It's the list.</em>”</blockquote>
+    <blockquote class="opinion__q" data-words>“Most outbound teams spend their energy writing better emails. The problem usually isn’t the email. <em>It’s the list.</em>”</blockquote>
   </section>
 
   <section class="profile" id="profile" aria-labelledby="p-h">
@@ -285,7 +283,7 @@
       <li><span>Nov 2024 to Apr 2025</span><span class="sr">: </span><b>Collaborations and Sponsorship Lead</b><span class="sr"> · </span><i>ACM Student Chapter, Manipal Institute of Technology, Bengaluru</i><span class="sr">. </span><p>Ran the 2025 CODE-AI sponsorship campaign alone.</p></li>
       <li><span>2024 to 2028</span><span class="sr">: </span><b>B.Tech Information Technology</b><span class="sr"> · </span><i>Manipal Institute of Technology, Bengaluru</i><span class="sr">. </span><p>Third year, graduating in 2028.</p></li>
     </ol>
-    <p class="rec__foot">21 certificates and job simulations, among them Electronic Arts Product Management, IBM Project Management and Microsoft Market Strategy. <a class="lk" href="resume.pdf">See the résumé</a></p>
+    <p class="rec__foot">Certificates include IBM Project Management and Microsoft Market Strategy. <a class="lk" href="resume.pdf">See the résumé</a></p>
   </section>
 </main>
 
@@ -308,6 +306,5 @@
 <script src="vendor/lenis.min.js" defer></script>
 <script src="x-common.js" defer></script>
 <script src="editorial.js" defer></script>
-<script src="onyx.js" defer></script>
 </body>
 </html>
